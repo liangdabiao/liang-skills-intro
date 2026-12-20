@@ -1,16 +1,16 @@
 # 项目集合 · 通俗易懂介绍索引
 
-本目录收录了 `E:\all-skill-t0` 这个 AI 技能项目集合中 **138 个项目** 的入门介绍，每篇都用大白话讲清楚"它能帮人解决什么问题、怎么用、谁适合用、以及它的边界在哪"。
+本目录收录了 `F:\all-skill-t0` 这个 AI 技能项目集合中 **177 个项目** 的入门介绍，每篇都用大白话讲清楚"它能帮人解决什么问题、怎么用、谁适合用、以及它的边界在哪"。
 
 > 说明：这批文章是面向"不懂技术的普通人"写的，刻意避免了术语堆砌。凡是"给做 AI 工具的人用的技能（skill）"，文中都明确标注了它不是双击打开的 App。
 
-> **配图状态**：全部 138 篇文章均已配齐「小黑手绘」风格插图（共 222 张），图片存放在 `assets/<项目名>/01.png`、`02.png`，严格遵循 `ian-xiaohei-illustrations` 技能的视觉 DNA（纯白背景、黑色手绘线稿、小黑 IP 作为动作主体、少量红/橙/蓝批注）。
+> **配图状态**：全部 177 篇文章均已配封面图（共 261 张），图片存放在 `assets/<项目名>/01.png`。原有 138 篇采用「小黑手绘」风格插图（部分含 `02.png`），2026-12 新增文章使用统一版式封面。
 
 > **完整分类索引**：见 [index.html](index.html)。本文件是该索引的文本镜像，由 `build_site.py` 自动同步生成，请勿手改目录部分。
 
 ---
 
-## 一、电商与广告类（28 篇）
+## 一、电商与广告类（30 篇）
 
 - [你的亚马逊商品，AI 导购看得懂吗？](amazon-listing-alexa-optimizer.md) — amazon-listing-alexa-optimizer
 - [想在亚马逊上卖好货？这一整套 AI 选品运营助手能帮上忙](amazon-skill.md) — amazon-skill
@@ -40,8 +40,10 @@
 - [对话里选模板、出电商图](claudesdk-ecom-image-chat.md) — claudesdk-ecom-image-chat
 - [亚马逊竞品 Listing 穿透分析工具](claudesdk-amazon-chat.md) — claudesdk-amazon-chat
 - [在 DeepSeek Harness 里直接出电商图](ecom-details-image-plugin.md) — ecom-details-image-plugin
+- [闲鱼卖家想省点事？它帮你预填上架、巡检消息和记账](xianyu-assistant.md) — xianyu-assistant
+- [想在自己电脑上养一个亚马逊运营助手？它打开浏览器就能干活](amazon-ecom-agent.md) — amazon-ecom-agent
 
-## 二、市场与选题调研类（14 篇）
+## 二、市场与选题调研类（17 篇）
 
 - [想摸清一家公司底细？让它去全网帮你挖](exa-company-research.md) — exa-company-research
 - [想出海卖货？先让它帮你摸透目标国市场](exa-foreign-trade-research.md) — exa-foreign-trade-research
@@ -57,8 +59,11 @@
 - [10 分钟出一份用户需求洞察报告](ai-investor.md) — ai-investor
 - [对话式用户需求洞察与机会分析](claudesdk-market-insight-chat.md) — claudesdk-market-insight-chat
 - [Claude SDK + Exa 的对话式调研平台](claudesdk-exa-chat.md) — claudesdk-exa-chat
+- [想靠小红书找副业机会？它帮你从平台生态里挖工具需求](xhs-tool-sidehustle.md) — xhs-tool-sidehustle
+- [有个生意点子想先在抖音验证？它替你读评论、打分出报告](douyin-business-validator.md) — douyin-business-validator
+- [不知道去哪找客户？招聘信息和地图上的门店能告诉你](hiring-signal-leadgen.md) — hiring-signal-leadgen
 
-## 三、教育科普与数学类（12 篇）
+## 三、教育科普与数学类（13 篇）
 
 - [一道解析几何题，怎么变成能动手拖的网页](edu-analytic-geometry.md) — edu-analytic-geometry
 - [化学反应到底怎么断键成键，让它变成能转着看的 3D 动画](edu-chem-reaction.md) — edu-chem-reaction
@@ -72,8 +77,9 @@
 - [一张科研/教学示意图，怎么让 AI 帮你画出来](stem-illustration.md) — stem-illustration
 - [想讲清楚一个数学概念，能不能让 AI 直接拍部短片？](math-concept-film.md) — math-concept-film
 - [聊天框里一句话搞定数学几何画图](geogebra-webchat.md) — geogebra-webchat
+- [想做能转着看的 3D 实验课件？它给你一套可运行的模板](3d-courseware.md) — 3d-courseware
 
-## 四、视频与动画类（20 篇）
+## 四、视频与动画类（31 篇）
 
 - [把数学证明做成动画视频，让公式自己&quot;长&quot;出来](geometry-math-proof-remotion.md) — geometry-math-proof-remotion
 - [拍视频前脑袋一团乱？它帮你把想法聊成一份能直接开拍的方案](hyperframes-video-spec-builder.md) — hyperframes-video-spec-builder
@@ -95,6 +101,17 @@
 - [对话式写出 Seedance 视频脚本和分镜](claudesdk-seedance-chat.md) — claudesdk-seedance-chat
 - [产品照一键变循环动图](product-motion-gif.md) — product-motion-gif
 - [乐高积木小人主演的 AI 动画](lego-cinematic-remix.md) — lego-cinematic-remix
+- [想让讲解稿变成手绘动画视频？它把图形一笔笔画出来](whiteboard-teacher-video.md) — whiteboard-teacher-video
+- [想让故事变成真人实拍质感的短剧？它把剧本到分镜一次走完](seedance-storyboard-generator-realman.md) — seedance-storyboard-generator-realman
+- [想做那种边画边讲的漫画短视频？它把故事拆成分镜直接出片](comic-story-video.md) — comic-story-video
+- [给一张人物照片，怎么让 AI 拍出真人感视频而不是塑料脸？](realistic-portrait-video.md) — realistic-portrait-video
+- [手绘讲解还想加微动效？它把矢量图解逐笔生长做成视频](whiteboard-teacher-video-motion.md) — whiteboard-teacher-video-motion
+- [想做一条结构准确的 STEM 科普视频？它把图和字幕分开管](stem-explainer-video.md) — stem-explainer-video
+- [想把故事做成汉风工笔动画？它连画风参考和声音都给你配齐](han-gongbi-seedance-storyboard.md) — han-gongbi-seedance-storyboard
+- [一张产品照能拍成 15 秒品牌 TVC？它按五镜骨架逐帧给你审](tvc-ad.md) — tvc-ad
+- [想用可灵写一条 45 秒古风打斗？它把导演级提示词拆给你](kling-extreme-performance.md) — kling-extreme-performance
+- [想做一条真人口播感的 UGC 视频？它把选素材到审片全串起来](liang-ugc-video.md) — liang-ugc-video
+- [想用 AI 做一支商业广告片？它从 Brief 一路管到审片](ai-ad-film.md) — ai-ad-film
 
 ## 五、写作与课程类（8 篇）
 
@@ -107,7 +124,7 @@
 - [一个站点学遍主流 AI Agent 框架](liangdabiao-github-io.md) — liangdabiao-github-io
 - [两个智能体合作写图文并茂的帖子](deep-search-write.md) — deep-search-write
 
-## 六、研究与智能体框架类（34 篇）
+## 六、研究与智能体框架类（42 篇）
 
 - [丢个主题进去，自动给你吐出一份带引用的完整研究报告](deep-research-agent.md) — deep-research-agent
 - [说一句&quot;帮我研究下茅台&quot;，它像投研团队一样给你出尽调报告](stock-deep-research.md) — stock-deep-research
@@ -143,8 +160,16 @@
 - [把本地 Skill 一键变成 HTTP API](langgraph-runtime-skill-agent.md) — langgraph-runtime-skill-agent
 - [后端程序员的轻量版 Coze 开发框架](simple-ai-toolset.md) — simple-ai-toolset
 - [Skill 是程序，MCP 是库，LLM 是语言](simple-agentic-stack.md) — simple-agentic-stack
+- [给个网址就知道怎么改才容易被 AI 推荐？它做成对话工具了](claudesdk-geo-chat.md) — claudesdk-geo-chat
+- [想在网页里让 5 个 AI 研究员一起干活？它把流程做成了对话](claudesdk-research-chat.md) — claudesdk-research-chat
+- [一堆电商评论看不过来？上传表格它给你画像和看板](claudesdk-review-chat.md) — claudesdk-review-chat
+- [想跨平台研究社媒话题？它把 14 个平台的数据接进对话](claudesdk-social-chat.md) — claudesdk-social-chat
+- [想让 AI 按 8 阶段给你做股票尽调？它做成网页对话了](claudesdk-stock-chat.md) — claudesdk-stock-chat
+- [一个问题派 10 个 AI 去查？它把深度研究做成了并行流水线](claudesdk-deep-research-chat.md) — claudesdk-deep-research-chat
+- [不会写代码也能分析表格？上传 CSV 让它自己写 Python 出图](claudesdk-data-chat.md) — claudesdk-data-chat
+- [DeepSeek Harness 插件全家桶：49 个 dsh-* 一次看懂](deepseek-harness-plugins.md) — deepseek-harness-plugins
 
-## 七、工具与杂项类（22 篇）
+## 七、工具与杂项类（28 篇）
 
 - [想把照片变成乐高像素画？交给它出拼搭说明书和零件清单](brickMosaic.md) — brickMosaic
 - [想自己做一款棋牌或桌游？它帮你把规则写成能跑的游戏](boardgame-io.md) — boardgame-io
@@ -168,3 +193,20 @@
 - [企业微信里的 AI 客户管理工作台](wecomcli-crm.md) — wecomcli-crm
 - [钉钉版 AI 效率系统：10 大工作流](dingtalk-cli-workflow.md) — dingtalk-cli-workflow
 - [把飞书多维表格变成会聊天的 CRM](lark-crm-feishu-cli.md) — lark-crm-feishu-cli
+- [想让 AI 看懂一张照片、复刻一种画风？这两个看图 Skill 很实用](glm-image-skills.md) — glm-image-skills
+- [想抓抖音、小红书、TikTok 的数据？这个新版助手直接查接口](tikhub_api_skill.md) — tikhub_api_skill
+- [一个人接私活总被坑？它把报价、定金、验收全管起来](opc-ops-skill.md) — opc-ops-skill
+- [生图提示词老写不好？它用 JSON 结构化地生成和修改](image-prompt-studio.md) — image-prompt-studio
+- [想让 AI 调用红狐数据？28 类 201 个接口一次查清](redfox_api_skill.md) — redfox_api_skill
+- [程序员想做能变现的小工具？它把选品到引流串成一条路](tool-sidehustle.md) — tool-sidehustle
+
+## 八、硬件与掌机类（8 篇）
+
+- [想在 R36S 掌机上开发游戏？这套 Godot 3.5 模板能直接跑](r36s-godot-dev.md) — r36s-godot-dev
+- [想让 AI 编码助手的工作状态变成桌面宠物？它搬到小方块屏上了](esp-mosaico-HachimoDock.md) — esp-mosaico-HachimoDock
+- [三键小机器也能听网络电台？它塞进了 18 个纯音乐台](ai-passport-music-radio.md) — ai-passport-music-radio
+- [小机器上想听央广？它把 radio.cn 官方流搬了进来](ai-passport-cnr-radio.md) — ai-passport-cnr-radio
+- [把全球 4 万多个电台装进口袋？它接了 radio-browser 数据库](ai-passport-radio-browser.md) — ai-passport-radio-browser
+- [给 ESP-Mosaico 写应用总踩坑？这份经验包让 Agent 少走弯路](esp-mosaico-app-development-skill.md) — esp-mosaico-app-development-skill
+- [把 AI Passport 接到 Hermes 智能体？这个仓库做了适配](hermes-passport.md) — hermes-passport
+- [想把 AI Passport 变成自己的语音终端？它接的是自托管 Octop](octop-passport.md) — octop-passport

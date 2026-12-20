@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>想让 AI 看懂一张照片、复刻一种画风？这两个看图 Skill 很实用 —— glm-image-skills 介绍</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<article class="post">
+  <nav class="crumbs"><a href="index.html">&larr; 全部文章</a> &middot; 工具与杂项类</nav>
+  <header class="post-head"><h1>想让 AI 看懂一张照片、复刻一种画风？这两个看图 Skill 很实用 —— glm-image-skills 介绍</h1></header>
+  <div class="content">
+<p><strong>代码仓库：</strong><a href="https://github.com/liangdabiao/glm-image-skills" target="_blank" rel="noopener">https://github.com/liangdabiao/glm-image-skills</a></p>
+<p>给 GLM 等视觉大模型用的两个看图技能：照片视觉身份证，把一张图变成 16:9 可视化分析板；图片风格蒸馏，把参考图变成可复用的中文提示词清单与风格档案。</p>
+<p><img alt="配图：想让 AI 看懂一张照片、复刻一种画风？这两个看图 Skill 很实用" src="assets/glm-image-skills/01.png" /></p>
+<h2>它到底能做什么</h2>
+<ul>
+<li>一张照片 → 结构化视觉分析板，人物、色彩、构图一目了然</li>
+<li>参考图 → 可复用的中文提示词清单和风格档案</li>
+<li>模型看图、脚本画板，产出是可直接拿去用的文档</li>
+</ul>
+<h2>怎么用</h2>
+<p>在支持 Skill 的 Agent（codex / workbuddy 等）里装好这个技能，直接用大白话下任务：</p>
+<p><strong>场景 1：帮我分析这张照片的视觉特征</strong>
+你：帮我分析这张照片的视觉特征
+AI：它调用照片视觉身份证，输出一页 16:9 分析板</p>
+<p><strong>场景 2：把这张参考图的风格提炼出来</strong>
+你：把这张参考图的风格提炼出来
+AI：它蒸馏出提示词清单和风格档案，方便后续复用</p>
+<h2>谁适合用</h2>
+<ul>
+<li>需要用 AI 复刻图片风格的设计师</li>
+<li>做电商图、海报、角色设定的创作者</li>
+</ul>
+<h2>一点说明 / 小提示</h2>
+<p>它是给 Agent 用的看图 Skill，不是修图软件；效果取决于所用视觉模型的能力。（GitHub 当前 268 star，最近推送 2026-12-13。）</p>
+  </div>
+  <footer class="pager">
+    <span class="prev"><a href="lark-crm-feishu-cli.html">&larr; 把飞书多维表格变成会聊天的 CRM</a></span>
+    <span class="next"><a href="tikhub_api_skill.html">想抓抖音、小红书、TikTok 的数据？这个新版助手直接查接口 &rarr;</a></span>
+  </footer>
+  <p class="back"><a href="index.html">&larr; 返回目录</a></p>
+</article>
+</body>
+</html>

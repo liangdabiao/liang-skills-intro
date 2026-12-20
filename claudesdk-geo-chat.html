@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>给个网址就知道怎么改才容易被 AI 推荐？它做成对话工具了 —— claudesdk-geo-chat 介绍</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<article class="post">
+  <nav class="crumbs"><a href="index.html">&larr; 全部文章</a> &middot; 研究与智能体框架类</nav>
+  <header class="post-head"><h1>给个网址就知道怎么改才容易被 AI 推荐？它做成对话工具了 —— claudesdk-geo-chat 介绍</h1></header>
+  <div class="content">
+<p><strong>代码仓库：</strong><a href="https://github.com/liangdabiao/claudesdk-geo-chat" target="_blank" rel="noopener">https://github.com/liangdabiao/claudesdk-geo-chat</a></p>
+<p>基于 Claude Agent SDK 的 GEO（生成式引擎优化）内容优化 Web 应用。输入 URL，系统自动调用 geo-content-optimizer 技能，跑 6 阶段分析流水线，生成中文内容优化建议报告。</p>
+<p><img alt="配图：给个网址就知道怎么改才容易被 AI 推荐？它做成对话工具了" src="assets/claudesdk-geo-chat/01.png" /></p>
+<h2>它到底能做什么</h2>
+<ul>
+<li>网页输入 URL，不用自己配复杂流程</li>
+<li>自动跑 6 阶段 GEO 分析</li>
+<li>产出中文优化建议报告</li>
+</ul>
+<h2>怎么用</h2>
+<p>在支持 Skill 的 Agent（codex / workbuddy 等）里装好这个技能，直接用大白话下任务：</p>
+<p><strong>场景 1：帮看看这个页面怎么改才容易被 AI 推荐</strong>
+你：帮看看这个页面怎么改才容易被 AI 推荐
+AI：它抓取页面并跑 GEO 分析流水线</p>
+<p><strong>场景 2：报告里说的改动怎么落地？</strong>
+你：报告里说的改动怎么落地？
+AI：它按问题点给出具体改文案建议</p>
+<h2>谁适合用</h2>
+<ul>
+<li>做 GEO、SEO 的运营</li>
+<li>想让内容被 AI 引用的站点作者</li>
+</ul>
+<h2>一点说明 / 小提示</h2>
+<p>这是完整 Web 应用仓库，不只是 Skill 文档；需要运行服务。（GitHub 当前 10 star，最近推送 2026-05-29。）</p>
+  </div>
+  <footer class="pager">
+    <span class="prev"><a href="simple-agentic-stack.html">&larr; Skill 是程序，MCP 是库，LLM 是语言</a></span>
+    <span class="next"><a href="claudesdk-research-chat.html">想在网页里让 5 个 AI 研究员一起干活？它把流程做成了对话 &rarr;</a></span>
+  </footer>
+  <p class="back"><a href="index.html">&larr; 返回目录</a></p>
+</article>
+</body>
+</html>

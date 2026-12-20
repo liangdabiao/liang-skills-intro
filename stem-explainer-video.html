@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>想做一条结构准确的 STEM 科普视频？它把图和字幕分开管 —— stem-explainer-video 介绍</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<article class="post">
+  <nav class="crumbs"><a href="index.html">&larr; 全部文章</a> &middot; 视频与动画类</nav>
+  <header class="post-head"><h1>想做一条结构准确的 STEM 科普视频？它把图和字幕分开管 —— stem-explainer-video 介绍</h1></header>
+  <div class="content">
+<p><strong>代码仓库：</strong><a href="https://github.com/liangdabiao/stem-explainer-video" target="_blank" rel="noopener">https://github.com/liangdabiao/stem-explainer-video</a></p>
+<p>STEM 科普视频生成 Skill。先生成结构严格的中文示意图，再用 MiniMax H3 以图为首帧驱动动画，最后由 Remotion 确定性叠加字幕、术语卡和标注，输出竖屏或横屏成片。</p>
+<p><img alt="配图：想做一条结构准确的 STEM 科普视频？它把图和字幕分开管" src="assets/stem-explainer-video/01.png" /></p>
+<h2>它到底能做什么</h2>
+<ul>
+<li>四层解耦：讲稿、plan、示意图、动画各自独立</li>
+<li>示意图要求结构严格，不做随手乱画的插图</li>
+<li>字幕和术语卡由 Remotion 叠上去，可控可改</li>
+</ul>
+<h2>怎么用</h2>
+<p>在支持 Skill 的 Agent（codex / workbuddy 等）里装好这个技能，直接用大白话下任务：</p>
+<p><strong>场景 1：把这个科学原理做成短视频</strong>
+你：把这个科学原理做成短视频
+AI：它先写讲稿和 plan，再出示意图和动画</p>
+<p><strong>场景 2：动效太贵了，能省一点吗？</strong>
+你：动效太贵了，能省一点吗？
+AI：它按成本控制分层给出省钱的动效方案</p>
+<h2>谁适合用</h2>
+<ul>
+<li>老师、科普作者</li>
+<li>做知识视频但怕画面不严谨的人</li>
+</ul>
+<h2>一点说明 / 小提示</h2>
+<p>它是给 Agent 用的 Skill，不是视频生成模型；成片依赖对应的生图、视频和渲染后端。（GitHub 当前 35 star，最近推送 2026-11-04。）</p>
+  </div>
+  <footer class="pager">
+    <span class="prev"><a href="whiteboard-teacher-video-motion.html">&larr; 手绘讲解还想加微动效？它把矢量图解逐笔生长做成视频</a></span>
+    <span class="next"><a href="han-gongbi-seedance-storyboard.html">想把故事做成汉风工笔动画？它连画风参考和声音都给你配齐 &rarr;</a></span>
+  </footer>
+  <p class="back"><a href="index.html">&larr; 返回目录</a></p>
+</article>
+</body>
+</html>

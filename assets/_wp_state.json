@@ -1,0 +1,1018 @@
+{
+ "categories": {
+  "电商与广告类": 38,
+  "市场与选题调研类": 39,
+  "教育科普与数学类": 40,
+  "视频与动画类": 41,
+  "写作与课程类": 42,
+  "研究与智能体框架类": 43,
+  "工具与杂项类": 44
+ },
+ "media": {
+  "assets/XHS_Business_Idea_Validator/01.png": {
+   "id": 976,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/XHS_Business_Idea_Validator-01.png"
+  },
+  "assets/XHS_Business_Idea_Validator/02.png": {
+   "id": 977,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/XHS_Business_Idea_Validator-02.png"
+  },
+  "assets/ai-data-hub/01.png": {
+   "id": 978,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/ai-data-hub-01.png"
+  },
+  "assets/ai-generated-english-podcast-videos/01.png": {
+   "id": 979,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/ai-generated-english-podcast-videos-01.png"
+  },
+  "assets/ai-investor/01.png": {
+   "id": 980,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/ai-investor-01.png"
+  },
+  "assets/ai-make-face-meme/01.png": {
+   "id": 981,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/ai-make-face-meme-01.png"
+  },
+  "assets/amazon-analyse/01.png": {
+   "id": 982,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/amazon-analyse-01.png"
+  },
+  "assets/amazon-analyse/02.png": {
+   "id": 983,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/amazon-analyse-02.png"
+  },
+  "assets/amazon-listing-alexa-optimizer/01.png": {
+   "id": 984,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/amazon-listing-alexa-optimizer-01.png"
+  },
+  "assets/amazon-listing-alexa-optimizer/02.png": {
+   "id": 985,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/amazon-listing-alexa-optimizer-02.png"
+  },
+  "assets/amazon-listing-builder/01.png": {
+   "id": 986,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/amazon-listing-builder-01.png"
+  },
+  "assets/amazon-listing-builder/02.png": {
+   "id": 987,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/amazon-listing-builder-02.png"
+  },
+  "assets/amazon-skill/01.png": {
+   "id": 988,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/amazon-skill-01.png"
+  },
+  "assets/amazon-skill/02.png": {
+   "id": 989,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/amazon-skill-02.png"
+  },
+  "assets/amazon-sorftime-research-mcp-skill/01.png": {
+   "id": 990,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/amazon-sorftime-research-mcp-skill-01.png"
+  },
+  "assets/apiz/01.png": {
+   "id": 991,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/apiz-01.png"
+  },
+  "assets/apiz/02.png": {
+   "id": 992,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/apiz-02.png"
+  },
+  "assets/apiz-use/01.png": {
+   "id": 993,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/apiz-use-01.png"
+  },
+  "assets/apiz-use/02.png": {
+   "id": 994,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/apiz-use-02.png"
+  },
+  "assets/autogen-financial-analysis/01.png": {
+   "id": 995,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/autogen-financial-analysis-01.png"
+  },
+  "assets/boardgame-io/01.png": {
+   "id": 996,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/boardgame-io-01.png"
+  },
+  "assets/boardgame-io/02.png": {
+   "id": 997,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/boardgame-io-02.png"
+  },
+  "assets/brickMosaic/01.png": {
+   "id": 998,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/brickMosaic-01.png"
+  },
+  "assets/brickMosaic/02.png": {
+   "id": 999,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/brickMosaic-02.png"
+  },
+  "assets/brightdata-research/01.png": {
+   "id": 1000,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/brightdata-research-01.png"
+  },
+  "assets/brightdata-research/02.png": {
+   "id": 1001,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/brightdata-research-02.png"
+  },
+  "assets/business-idea-validator/01.png": {
+   "id": 1002,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/business-idea-validator-01.png"
+  },
+  "assets/category-selection/01.png": {
+   "id": 1003,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/category-selection-01.png"
+  },
+  "assets/category-selection/02.png": {
+   "id": 1004,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/category-selection-02.png"
+  },
+  "assets/claude-agent-sdk/01.png": {
+   "id": 1005,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/claude-agent-sdk-01.png"
+  },
+  "assets/claude-agent-sdk/02.png": {
+   "id": 1006,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/claude-agent-sdk-02.png"
+  },
+  "assets/claude-code-deep-research-main/01.png": {
+   "id": 1007,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/claude-code-deep-research-main-01.png"
+  },
+  "assets/claude-code-stock-deep-research-agent/01.png": {
+   "id": 1008,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/claude-code-stock-deep-research-agent-01.png"
+  },
+  "assets/claude-data-analysis/01.png": {
+   "id": 1009,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/claude-data-analysis-01.png"
+  },
+  "assets/claude-data-analysis/02.png": {
+   "id": 1010,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/claude-data-analysis-02.png"
+  },
+  "assets/claude-data-analysis-ultra-main/01.png": {
+   "id": 1011,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/claude-data-analysis-ultra-main-01.png"
+  },
+  "assets/claudesdk-amazon-chat/01.png": {
+   "id": 1012,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/claudesdk-amazon-chat-01.png"
+  },
+  "assets/claudesdk-amazon-skills-chat/01.png": {
+   "id": 1013,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/claudesdk-amazon-skills-chat-01.png"
+  },
+  "assets/claudesdk-ecom-image-chat/01.png": {
+   "id": 1014,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/claudesdk-ecom-image-chat-01.png"
+  },
+  "assets/claudesdk-exa-chat/01.png": {
+   "id": 1015,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/claudesdk-exa-chat-01.png"
+  },
+  "assets/claudesdk-financial-chart-chat/01.png": {
+   "id": 1016,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/claudesdk-financial-chart-chat-01.png"
+  },
+  "assets/claudesdk-market-insight-chat/01.png": {
+   "id": 1017,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/claudesdk-market-insight-chat-01.png"
+  },
+  "assets/claudesdk-seedance-chat/01.png": {
+   "id": 1018,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/claudesdk-seedance-chat-01.png"
+  },
+  "assets/claudesdk-skill/01.png": {
+   "id": 1019,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/claudesdk-skill-01.png"
+  },
+  "assets/course-site-skill/01.png": {
+   "id": 1020,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/course-site-skill-01.png"
+  },
+  "assets/course-site-skill/02.png": {
+   "id": 1021,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/course-site-skill-02.png"
+  },
+  "assets/crewai-stock-analysis-system/01.png": {
+   "id": 1022,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/crewai-stock-analysis-system-01.png"
+  },
+  "assets/deep-research-agent/01.png": {
+   "id": 1023,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/deep-research-agent-01.png"
+  },
+  "assets/deep-research-agent/02.png": {
+   "id": 1024,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/deep-research-agent-02.png"
+  },
+  "assets/deep-search-write/01.png": {
+   "id": 1025,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/deep-search-write-01.png"
+  },
+  "assets/deepseek-v4-flash-vision-rag/01.png": {
+   "id": 1026,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/deepseek-v4-flash-vision-rag-01.png"
+  },
+  "assets/deepseek-v4-flash-vision-rag/02.png": {
+   "id": 1027,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/deepseek-v4-flash-vision-rag-02.png"
+  },
+  "assets/deepseek-v4-flash-vision-video-rag/01.png": {
+   "id": 1028,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/deepseek-v4-flash-vision-video-rag-01.png"
+  },
+  "assets/deepseek-v4-flash-vision-video-rag/02.png": {
+   "id": 1029,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/deepseek-v4-flash-vision-video-rag-02.png"
+  },
+  "assets/dingtalk-cli-workflow/01.png": {
+   "id": 1030,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/dingtalk-cli-workflow-01.png"
+  },
+  "assets/directing-xiaohei-videos/01.png": {
+   "id": 1031,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/directing-xiaohei-videos-01.png"
+  },
+  "assets/directing-xiaohei-videos/02.png": {
+   "id": 1032,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/directing-xiaohei-videos-02.png"
+  },
+  "assets/do-deepagents-skill/01.png": {
+   "id": 1033,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/do-deepagents-skill-01.png"
+  },
+  "assets/dsh-plugin-developer-skill/01.png": {
+   "id": 1034,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/dsh-plugin-developer-skill-01.png"
+  },
+  "assets/easy-amazon-voc/01.png": {
+   "id": 1035,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/easy-amazon-voc-01.png"
+  },
+  "assets/easy-investment-agent-crewai/01.png": {
+   "id": 1036,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/easy-investment-agent-crewai-01.png"
+  },
+  "assets/ecom-details-image/01.png": {
+   "id": 1037,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/ecom-details-image-01.png"
+  },
+  "assets/ecom-details-image/02.png": {
+   "id": 1038,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/ecom-details-image-02.png"
+  },
+  "assets/ecom-details-image-plugin/01.png": {
+   "id": 1039,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/ecom-details-image-plugin-01.png"
+  },
+  "assets/ecom-details-image-ui/01.png": {
+   "id": 1040,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/ecom-details-image-ui-01.png"
+  },
+  "assets/ecom-video-seedance-prompt/01.png": {
+   "id": 1041,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/ecom-video-seedance-prompt-01.png"
+  },
+  "assets/ecom-video-seedance-prompt/02.png": {
+   "id": 1042,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/ecom-video-seedance-prompt-02.png"
+  },
+  "assets/edu-analytic-geometry/01.png": {
+   "id": 1043,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/edu-analytic-geometry-01.png"
+  },
+  "assets/edu-analytic-geometry/02.png": {
+   "id": 1044,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/edu-analytic-geometry-02.png"
+  },
+  "assets/edu-chem-reaction/01.png": {
+   "id": 1045,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/edu-chem-reaction-01.png"
+  },
+  "assets/edu-chem-reaction/02.png": {
+   "id": 1046,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/edu-chem-reaction-02.png"
+  },
+  "assets/edu-chem-tutorial/01.png": {
+   "id": 1047,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/edu-chem-tutorial-01.png"
+  },
+  "assets/edu-chem-tutorial/02.png": {
+   "id": 1048,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/edu-chem-tutorial-02.png"
+  },
+  "assets/edu-physics/01.png": {
+   "id": 1049,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/edu-physics-01.png"
+  },
+  "assets/edu-physics/02.png": {
+   "id": 1050,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/edu-physics-02.png"
+  },
+  "assets/edu-physics-3d/01.png": {
+   "id": 1051,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/edu-physics-3d-01.png"
+  },
+  "assets/edu-physics-3d/02.png": {
+   "id": 1052,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/edu-physics-3d-02.png"
+  },
+  "assets/edu-plane-geometry/01.png": {
+   "id": 1053,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/edu-plane-geometry-01.png"
+  },
+  "assets/edu-plane-geometry/02.png": {
+   "id": 1054,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/edu-plane-geometry-02.png"
+  },
+  "assets/edu-sci-viz/01.png": {
+   "id": 1055,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/edu-sci-viz-01.png"
+  },
+  "assets/edu-sci-viz/02.png": {
+   "id": 1056,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/edu-sci-viz-02.png"
+  },
+  "assets/edu-solid-geometry/01.png": {
+   "id": 1057,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/edu-solid-geometry-01.png"
+  },
+  "assets/edu-solid-geometry/02.png": {
+   "id": 1058,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/edu-solid-geometry-02.png"
+  },
+  "assets/exa-company-research/01.png": {
+   "id": 1059,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/exa-company-research-01.png"
+  },
+  "assets/exa-company-research/02.png": {
+   "id": 1060,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/exa-company-research-02.png"
+  },
+  "assets/exa-foreign-trade-research/01.png": {
+   "id": 1061,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/exa-foreign-trade-research-01.png"
+  },
+  "assets/exa-foreign-trade-research/02.png": {
+   "id": 1062,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/exa-foreign-trade-research-02.png"
+  },
+  "assets/facebook-ads-analyzer/01.png": {
+   "id": 1063,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/facebook-ads-analyzer-01.png"
+  },
+  "assets/facebook-ads-analyzer/02.png": {
+   "id": 1064,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/facebook-ads-analyzer-02.png"
+  },
+  "assets/fashion-ai/01.png": {
+   "id": 1065,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/fashion-ai-01.png"
+  },
+  "assets/fastmoss-rpa/01.png": {
+   "id": 1066,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/fastmoss-rpa-01.png"
+  },
+  "assets/fastmoss-rpa/02.png": {
+   "id": 1067,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/fastmoss-rpa-02.png"
+  },
+  "assets/fetch-everything/01.png": {
+   "id": 1068,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/fetch-everything-01.png"
+  },
+  "assets/flue-framework/01.png": {
+   "id": 1069,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/flue-framework-01.png"
+  },
+  "assets/flue-framework/02.png": {
+   "id": 1070,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/flue-framework-02.png"
+  },
+  "assets/game-gameability/01.png": {
+   "id": 1071,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/game-gameability-01.png"
+  },
+  "assets/game-gameability/02.png": {
+   "id": 1072,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/game-gameability-02.png"
+  },
+  "assets/geo-content-optimizer/01.png": {
+   "id": 1073,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/geo-content-optimizer-01.png"
+  },
+  "assets/geo-content-optimizer/02.png": {
+   "id": 1074,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/geo-content-optimizer-02.png"
+  },
+  "assets/geo-optimizer/01.png": {
+   "id": 1075,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/geo-optimizer-01.png"
+  },
+  "assets/geo-optimizer/02.png": {
+   "id": 1076,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/geo-optimizer-02.png"
+  },
+  "assets/geogebra-webchat/01.png": {
+   "id": 1077,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/geogebra-webchat-01.png"
+  },
+  "assets/geolook/01.png": {
+   "id": 1078,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/geolook-01.png"
+  },
+  "assets/geolook/02.png": {
+   "id": 1079,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/geolook-02.png"
+  },
+  "assets/geometry-math-proof-remotion/01.png": {
+   "id": 1080,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/geometry-math-proof-remotion-01.png"
+  },
+  "assets/geometry-math-proof-remotion/02.png": {
+   "id": 1081,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/geometry-math-proof-remotion-02.png"
+  },
+  "assets/glm-5.3-flash-vision-rag/01.png": {
+   "id": 1082,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/glm-5.3-flash-vision-rag-01.png"
+  },
+  "assets/glm-5.3-flash-vision-rag/02.png": {
+   "id": 1083,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/glm-5.3-flash-vision-rag-02.png"
+  },
+  "assets/glm-5.3-flash-vision-video-rag/01.png": {
+   "id": 1084,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/glm-5.3-flash-vision-video-rag-01.png"
+  },
+  "assets/glm-5.3-flash-vision-video-rag/02.png": {
+   "id": 1085,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/glm-5.3-flash-vision-video-rag-02.png"
+  },
+  "assets/glm-ecom-video-seedance-prompt/01.png": {
+   "id": 1086,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/glm-ecom-video-seedance-prompt-01.png"
+  },
+  "assets/glm-ecom-video-seedance-prompt/02.png": {
+   "id": 1087,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/glm-ecom-video-seedance-prompt-02.png"
+  },
+  "assets/godogen/01.png": {
+   "id": 1088,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/godogen-01.png"
+  },
+  "assets/hstech-2026-ai-summary/01.png": {
+   "id": 1089,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/hstech-2026-ai-summary-01.png"
+  },
+  "assets/hyperframes-fix/01.png": {
+   "id": 1090,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/hyperframes-fix-01.png"
+  },
+  "assets/hyperframes-video-spec-builder/01.png": {
+   "id": 1091,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/hyperframes-video-spec-builder-01.png"
+  },
+  "assets/hyperframes-video-spec-builder/02.png": {
+   "id": 1092,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/hyperframes-video-spec-builder-02.png"
+  },
+  "assets/i18n-helper-skills/01.png": {
+   "id": 1093,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/i18n-helper-skills-01.png"
+  },
+  "assets/i18n-helper-skills/02.png": {
+   "id": 1094,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/i18n-helper-skills-02.png"
+  },
+  "assets/ian-xiaohei-illustrations/01.png": {
+   "id": 1095,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/ian-xiaohei-illustrations-01.png"
+  },
+  "assets/ian-xiaohei-illustrations/02.png": {
+   "id": 1096,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/ian-xiaohei-illustrations-02.png"
+  },
+  "assets/investment-agent-langgraph-crewai/01.png": {
+   "id": 1097,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/investment-agent-langgraph-crewai-01.png"
+  },
+  "assets/keyword-research/01.png": {
+   "id": 1098,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/keyword-research-01.png"
+  },
+  "assets/keyword-research/02.png": {
+   "id": 1099,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/keyword-research-02.png"
+  },
+  "assets/langgraph-multi-agent-rag-customer-support/01.png": {
+   "id": 1100,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/langgraph-multi-agent-rag-customer-support-01.png"
+  },
+  "assets/langgraph-runtime-skill-agent/01.png": {
+   "id": 1101,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/langgraph-runtime-skill-agent-01.png"
+  },
+  "assets/lark-crm-feishu-cli/01.png": {
+   "id": 1102,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/lark-crm-feishu-cli-01.png"
+  },
+  "assets/lark-workflow-feishu-cli/01.png": {
+   "id": 1103,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/lark-workflow-feishu-cli-01.png"
+  },
+  "assets/lego-cinematic-remix/01.png": {
+   "id": 1104,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/lego-cinematic-remix-01.png"
+  },
+  "assets/liangdabiao-github-io/01.png": {
+   "id": 1105,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/liangdabiao-github-io-01.png"
+  },
+  "assets/liurun-bookwriter/01.png": {
+   "id": 1106,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/liurun-bookwriter-01.png"
+  },
+  "assets/liurun-bookwriter/02.png": {
+   "id": 1107,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/liurun-bookwriter-02.png"
+  },
+  "assets/llm-agent-resume/01.png": {
+   "id": 1108,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/llm-agent-resume-01.png"
+  },
+  "assets/llm-wiki/01.png": {
+   "id": 1109,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/llm-wiki-01.png"
+  },
+  "assets/llm-wiki-claude-agent-sdk-agentic-rag/01.png": {
+   "id": 1110,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/llm-wiki-claude-agent-sdk-agentic-rag-01.png"
+  },
+  "assets/luozhenyu-bookwriter/01.png": {
+   "id": 1111,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/luozhenyu-bookwriter-01.png"
+  },
+  "assets/luozhenyu-bookwriter/02.png": {
+   "id": 1112,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/luozhenyu-bookwriter-02.png"
+  },
+  "assets/make-prompt-seedance2/01.png": {
+   "id": 1113,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/make-prompt-seedance2-01.png"
+  },
+  "assets/make-prompt-seedance2/02.png": {
+   "id": 1114,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/make-prompt-seedance2-02.png"
+  },
+  "assets/market-insight/01.png": {
+   "id": 1115,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/market-insight-01.png"
+  },
+  "assets/market-insight/02.png": {
+   "id": 1116,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/market-insight-02.png"
+  },
+  "assets/math-concept-film/01.png": {
+   "id": 1117,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/math-concept-film-01.png"
+  },
+  "assets/math-concept-film/02.png": {
+   "id": 1118,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/math-concept-film-02.png"
+  },
+  "assets/mathigon-skill/01.png": {
+   "id": 1119,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/mathigon-skill-01.png"
+  },
+  "assets/mathigon-skill/02.png": {
+   "id": 1120,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/mathigon-skill-02.png"
+  },
+  "assets/monica-crm-claude-skill/01.png": {
+   "id": 1121,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/monica-crm-claude-skill-01.png"
+  },
+  "assets/multimodal-rag/01.png": {
+   "id": 1122,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/multimodal-rag-01.png"
+  },
+  "assets/paper-cutout-remotion/01.png": {
+   "id": 1123,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/paper-cutout-remotion-01.png"
+  },
+  "assets/paper-cutout-remotion/02.png": {
+   "id": 1124,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/paper-cutout-remotion-02.png"
+  },
+  "assets/perler-beads-ai/01.png": {
+   "id": 1125,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/perler-beads-ai-01.png"
+  },
+  "assets/perler-beads-applet/01.png": {
+   "id": 1126,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/perler-beads-applet-01.png"
+  },
+  "assets/pindou-pattern/01.png": {
+   "id": 1127,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/pindou-pattern-01.png"
+  },
+  "assets/pindou-pattern/02.png": {
+   "id": 1128,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/pindou-pattern-02.png"
+  },
+  "assets/podcast-shorts-remotion/01.png": {
+   "id": 1129,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/podcast-shorts-remotion-01.png"
+  },
+  "assets/podcast-shorts-remotion/02.png": {
+   "id": 1130,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/podcast-shorts-remotion-02.png"
+  },
+  "assets/product-motion-gif/01.png": {
+   "id": 1131,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/product-motion-gif-01.png"
+  },
+  "assets/product-research/01.png": {
+   "id": 1132,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/product-research-01.png"
+  },
+  "assets/product-research/02.png": {
+   "id": 1133,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/product-research-02.png"
+  },
+  "assets/reddit-business-idea-validator/01.png": {
+   "id": 1134,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/reddit-business-idea-validator-01.png"
+  },
+  "assets/reddit-business-idea-validator/02.png": {
+   "id": 1135,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/reddit-business-idea-validator-02.png"
+  },
+  "assets/resume-matcher/01.png": {
+   "id": 1136,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/resume-matcher-01.png"
+  },
+  "assets/resume-matcher/02.png": {
+   "id": 1137,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/resume-matcher-02.png"
+  },
+  "assets/resume-matcher-agent-cn/01.png": {
+   "id": 1138,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/resume-matcher-agent-cn-01.png"
+  },
+  "assets/review-analysis/01.png": {
+   "id": 1139,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/review-analysis-01.png"
+  },
+  "assets/review-analysis/02.png": {
+   "id": 1140,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/review-analysis-02.png"
+  },
+  "assets/seedance2-storyboard/01.png": {
+   "id": 1141,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/seedance2-storyboard-01.png"
+  },
+  "assets/seedance2-storyboard/02.png": {
+   "id": 1142,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/seedance2-storyboard-02.png"
+  },
+  "assets/seekmoney-ai/01.png": {
+   "id": 1143,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/seekmoney-ai-01.png"
+  },
+  "assets/sellersprite-amazon-research/01.png": {
+   "id": 1144,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/sellersprite-amazon-research-01.png"
+  },
+  "assets/sellersprite-amazon-research/02.png": {
+   "id": 1145,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/sellersprite-amazon-research-02.png"
+  },
+  "assets/sellersprite-rpa/01.png": {
+   "id": 1146,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/sellersprite-rpa-01.png"
+  },
+  "assets/sellersprite-rpa/02.png": {
+   "id": 1147,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/sellersprite-rpa-02.png"
+  },
+  "assets/sif-amazon-research/01.png": {
+   "id": 1148,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/sif-amazon-research-01.png"
+  },
+  "assets/sif-amazon-research/02.png": {
+   "id": 1149,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/sif-amazon-research-02.png"
+  },
+  "assets/simple-agentic-stack/01.png": {
+   "id": 1150,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/simple-agentic-stack-01.png"
+  },
+  "assets/simple-ai-toolset/01.png": {
+   "id": 1151,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/simple-ai-toolset-01.png"
+  },
+  "assets/simple-claude-deep-research-agent/01.png": {
+   "id": 1152,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/simple-claude-deep-research-agent-01.png"
+  },
+  "assets/simple-review-analyzer/01.png": {
+   "id": 1153,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/simple-review-analyzer-01.png"
+  },
+  "assets/simple-review-analyzer/02.png": {
+   "id": 1154,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/simple-review-analyzer-02.png"
+  },
+  "assets/skill-kefu/01.png": {
+   "id": 1155,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/skill-kefu-01.png"
+  },
+  "assets/skill-ten-prompt-generator/01.png": {
+   "id": 1156,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/skill-ten-prompt-generator-01.png"
+  },
+  "assets/smy-seedance-storyboard/01.png": {
+   "id": 1157,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/smy-seedance-storyboard-01.png"
+  },
+  "assets/social-research-agent/01.png": {
+   "id": 1158,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/social-research-agent-01.png"
+  },
+  "assets/sorftime-rpa/01.png": {
+   "id": 1159,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/sorftime-rpa-01.png"
+  },
+  "assets/sorftime-rpa/02.png": {
+   "id": 1160,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/sorftime-rpa-02.png"
+  },
+  "assets/sprite-gen/01.png": {
+   "id": 1161,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/sprite-gen-01.png"
+  },
+  "assets/sprite-gen/02.png": {
+   "id": 1162,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/sprite-gen-02.png"
+  },
+  "assets/staticshield/01.png": {
+   "id": 1163,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/staticshield-01.png"
+  },
+  "assets/staticshield/02.png": {
+   "id": 1164,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/staticshield-02.png"
+  },
+  "assets/stem-illustration/01.png": {
+   "id": 1165,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/stem-illustration-01.png"
+  },
+  "assets/stem-illustration/02.png": {
+   "id": 1166,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/stem-illustration-02.png"
+  },
+  "assets/stock-deep-research/01.png": {
+   "id": 1167,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/stock-deep-research-01.png"
+  },
+  "assets/stock-deep-research/02.png": {
+   "id": 1168,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/stock-deep-research-02.png"
+  },
+  "assets/story-handdrawn-remotion/01.png": {
+   "id": 1169,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/story-handdrawn-remotion-01.png"
+  },
+  "assets/story-handdrawn-remotion/02.png": {
+   "id": 1170,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/story-handdrawn-remotion-02.png"
+  },
+  "assets/story-handdrawn-video/01.png": {
+   "id": 1171,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/story-handdrawn-video-01.png"
+  },
+  "assets/story-handdrawn-video/02.png": {
+   "id": 1172,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/story-handdrawn-video-02.png"
+  },
+  "assets/talking-head-remotion/01.png": {
+   "id": 1173,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/talking-head-remotion-01.png"
+  },
+  "assets/talking-head-remotion/02.png": {
+   "id": 1174,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/talking-head-remotion-02.png"
+  },
+  "assets/tikhub-api-helper/01.png": {
+   "id": 1175,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/tikhub-api-helper-01.png"
+  },
+  "assets/tikhub-api-helper/02.png": {
+   "id": 1176,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/tikhub-api-helper-02.png"
+  },
+  "assets/video-clone-lite/01.png": {
+   "id": 1177,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/video-clone-lite-01.png"
+  },
+  "assets/wechat-article-remotion/01.png": {
+   "id": 1178,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/wechat-article-remotion-01.png"
+  },
+  "assets/wechat-article-remotion/02.png": {
+   "id": 1179,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/wechat-article-remotion-02.png"
+  },
+  "assets/wechat-writer/01.png": {
+   "id": 1180,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/wechat-writer-01.png"
+  },
+  "assets/wechat-writer/02.png": {
+   "id": 1181,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/wechat-writer-02.png"
+  },
+  "assets/wecomcli-crm/01.png": {
+   "id": 1182,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/wecomcli-crm-01.png"
+  },
+  "assets/weekend-city-trip/01.png": {
+   "id": 1183,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/weekend-city-trip-01.png"
+  },
+  "assets/weekend-city-trip/02.png": {
+   "id": 1184,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/weekend-city-trip-02.png"
+  },
+  "assets/whiteboard-explainer/01.png": {
+   "id": 1185,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/whiteboard-explainer-01.png"
+  },
+  "assets/whiteboard-explainer/02.png": {
+   "id": 1186,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/whiteboard-explainer-02.png"
+  },
+  "assets/wordpress-kefu-ai-agent/01.png": {
+   "id": 1187,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/wordpress-kefu-ai-agent-01.png"
+  },
+  "assets/xhs-business-validator/01.png": {
+   "id": 1188,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/xhs-business-validator-01.png"
+  },
+  "assets/xhs-business-validator/02.png": {
+   "id": 1189,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/xhs-business-validator-02.png"
+  },
+  "assets/xiyou-insight/01.png": {
+   "id": 1190,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/xiyou-insight-01.png"
+  },
+  "assets/xiyou-insight/02.png": {
+   "id": 1191,
+   "url": "https://liangdabiao.com/wp-content/uploads/2026/10/xiyou-insight-02.png"
+  }
+ },
+ "posts": {
+  "amazon-listing-alexa-optimizer": 1192,
+  "amazon-skill": 1193,
+  "amazon-analyse": 1194,
+  "amazon-listing-builder": 1195,
+  "category-selection": 1196,
+  "keyword-research": 1197,
+  "product-research": 1198,
+  "review-analysis": 1199,
+  "sellersprite-amazon-research": 1200,
+  "sif-amazon-research": 1201,
+  "xiyou-insight": 1202,
+  "apiz": 1203,
+  "apiz-use": 1204,
+  "facebook-ads-analyzer": 1205,
+  "fastmoss-rpa": 1206,
+  "sellersprite-rpa": 1207,
+  "sorftime-rpa": 1208,
+  "ecom-video-seedance-prompt": 1209,
+  "glm-ecom-video-seedance-prompt": 1210,
+  "ecom-details-image": 1211,
+  "amazon-sorftime-research-mcp-skill": 1212,
+  "fashion-ai": 1213,
+  "easy-amazon-voc": 1214,
+  "ecom-details-image-ui": 1215,
+  "claudesdk-amazon-skills-chat": 1216,
+  "claudesdk-ecom-image-chat": 1217,
+  "claudesdk-amazon-chat": 1218,
+  "ecom-details-image-plugin": 1219,
+  "exa-company-research": 1220,
+  "exa-foreign-trade-research": 1221,
+  "market-insight": 1222,
+  "reddit-business-idea-validator": 1223,
+  "xhs-business-validator": 1224,
+  "XHS_Business_Idea_Validator": 1225,
+  "simple-review-analyzer": 1226,
+  "brightdata-research": 1227,
+  "business-idea-validator": 1228,
+  "seekmoney-ai": 1229,
+  "social-research-agent": 1230,
+  "ai-investor": 1231,
+  "claudesdk-market-insight-chat": 1232,
+  "claudesdk-exa-chat": 1233,
+  "edu-analytic-geometry": 1234,
+  "edu-chem-reaction": 1245,
+  "edu-chem-tutorial": 1246,
+  "edu-physics": 1247,
+  "edu-physics-3d": 1248,
+  "edu-plane-geometry": 1249,
+  "edu-sci-viz": 1250,
+  "edu-solid-geometry": 1251,
+  "mathigon-skill": 1252,
+  "stem-illustration": 1253,
+  "math-concept-film": 1254,
+  "geogebra-webchat": 1255,
+  "geometry-math-proof-remotion": 1256,
+  "hyperframes-video-spec-builder": 1257,
+  "make-prompt-seedance2": 1258,
+  "paper-cutout-remotion": 1259,
+  "podcast-shorts-remotion": 1260,
+  "story-handdrawn-remotion": 1261,
+  "story-handdrawn-video": 1262,
+  "talking-head-remotion": 1263,
+  "wechat-article-remotion": 1264,
+  "whiteboard-explainer": 1265,
+  "seedance2-storyboard": 1266,
+  "directing-xiaohei-videos": 1267,
+  "hyperframes-fix": 1268,
+  "ai-generated-english-podcast-videos": 1269,
+  "smy-seedance-storyboard": 1270,
+  "video-clone-lite": 1271,
+  "ai-make-face-meme": 1272,
+  "claudesdk-seedance-chat": 1273,
+  "product-motion-gif": 1274,
+  "lego-cinematic-remix": 1275,
+  "liurun-bookwriter": 1276,
+  "luozhenyu-bookwriter": 1277,
+  "course-site-skill": 1278,
+  "i18n-helper-skills": 1279,
+  "wechat-writer": 1280,
+  "ian-xiaohei-illustrations": 1281,
+  "liangdabiao-github-io": 1282,
+  "deep-search-write": 1283,
+  "deep-research-agent": 1284,
+  "stock-deep-research": 1285,
+  "claude-agent-sdk": 1286,
+  "flue-framework": 1287,
+  "game-gameability": 1288,
+  "deepseek-v4-flash-vision-rag": 1289,
+  "deepseek-v4-flash-vision-video-rag": 1290,
+  "glm-5.3-flash-vision-rag": 1291,
+  "glm-5.3-flash-vision-video-rag": 1292,
+  "claude-data-analysis": 1293,
+  "easy-investment-agent-crewai": 1294,
+  "claude-code-stock-deep-research-agent": 1295,
+  "claude-data-analysis-ultra-main": 1296,
+  "claude-code-deep-research-main": 1297,
+  "crewai-stock-analysis-system": 1298,
+  "autogen-financial-analysis": 1299,
+  "llm-wiki": 1300,
+  "godogen": 1301,
+  "skill-ten-prompt-generator": 1302,
+  "investment-agent-langgraph-crewai": 1303,
+  "fetch-everything": 1304,
+  "multimodal-rag": 1305,
+  "llm-wiki-claude-agent-sdk-agentic-rag": 1306,
+  "simple-claude-deep-research-agent": 1307,
+  "claudesdk-skill": 1308,
+  "dsh-plugin-developer-skill": 1309,
+  "hstech-2026-ai-summary": 1310,
+  "ai-data-hub": 1311,
+  "claudesdk-financial-chart-chat": 1312,
+  "do-deepagents-skill": 1313,
+  "monica-crm-claude-skill": 1314,
+  "langgraph-runtime-skill-agent": 1315,
+  "simple-ai-toolset": 1316,
+  "simple-agentic-stack": 1317,
+  "brickMosaic": 1318,
+  "boardgame-io": 1319,
+  "tikhub-api-helper": 1320,
+  "geo-optimizer": 1321,
+  "geo-content-optimizer": 1322,
+  "geolook": 1323,
+  "resume-matcher": 1324,
+  "sprite-gen": 1325,
+  "staticshield": 1326,
+  "weekend-city-trip": 1327,
+  "pindou-pattern": 1328,
+  "langgraph-multi-agent-rag-customer-support": 1329,
+  "perler-beads-ai": 1330,
+  "resume-matcher-agent-cn": 1331,
+  "llm-agent-resume": 1332,
+  "wordpress-kefu-ai-agent": 1333,
+  "lark-workflow-feishu-cli": 1334,
+  "skill-kefu": 1335,
+  "perler-beads-applet": 1336,
+  "wecomcli-crm": 1337,
+  "dingtalk-cli-workflow": 1338,
+  "lark-crm-feishu-cli": 1339
+ },
+ "uploaded_files": {}
+}

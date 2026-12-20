@@ -1,0 +1,830 @@
+[
+ {
+  "slug": "XHS_Business_Idea_Validator",
+  "title": "那个最早的小红书生意验证器原版 —— XHS_Business_Idea_Validator 介绍",
+  "link": "https://github.com/liangdabiao/XHS_Business_Idea_Validator",
+  "img": true
+ },
+ {
+  "slug": "_aefs_readme_backup",
+  "title": "├── prompt-loss-function-selector.md",
+  "link": "https://github.com/liangdabiao/ai-engineering-from-scratch/stargazers\"><img",
+  "img": false
+ },
+ {
+  "slug": "ai-data-hub",
+  "title": "AI 项目的一体化数据底座 —— ai-data-hub 介绍",
+  "link": "https://github.com/liangdabiao/AI_data_hub",
+  "img": true
+ },
+ {
+  "slug": "ai-generated-english-podcast-videos",
+  "title": "一键生成英语对话教学短视频 —— ai-generated-english-podcast-videos 介绍",
+  "link": "https://github.com/liangdabiao/AI-generated-English-podcast-videos",
+  "img": true
+ },
+ {
+  "slug": "ai-investor",
+  "title": "10 分钟出一份用户需求洞察报告 —— ai-investor 介绍",
+  "link": "https://github.com/liangdabiao/ai-investor",
+  "img": true
+ },
+ {
+  "slug": "ai-make-face-meme",
+  "title": "上传一张照片，AI 生成 12 帧定格动画 —— ai-make-face-meme 介绍",
+  "link": "https://github.com/liangdabiao/ai-make-face-meme",
+  "img": true
+ },
+ {
+  "slug": "amazon-analyse",
+  "title": "想摸清亚马逊竞品底细？用 AI 一键出竞品情报报告 —— amazon-analyse 介绍",
+  "link": "https://github.com/liangdabiao/amazon-sorftime-research-MCP-skill/tree/main/SKILLS/skills/amazon-analyse",
+  "img": true
+ },
+ {
+  "slug": "amazon-listing-alexa-optimizer",
+  "title": "你的亚马逊商品，AI 导购看得懂吗？—— amazon-listing-alexa-optimizer 介绍",
+  "link": "https://github.com/liangdabiao/amazon-listing-alexa-optimizer",
+  "img": true
+ },
+ {
+  "slug": "amazon-listing-builder",
+  "title": "想写出能打的亚马逊 Listing？让 AI 按新算法帮你打造 —— amazon-listing-builder 介绍",
+  "link": "https://github.com/liangdabiao/amazon-sorftime-research-MCP-skill/tree/main/SKILLS/skills/amazon-listing-builder",
+  "img": true
+ },
+ {
+  "slug": "amazon-skill",
+  "title": "想在亚马逊上卖好货？这一整套 AI 选品运营助手能帮上忙 —— amazon-skill 介绍",
+  "link": "https://github.com/liangdabiao/Amazon-Skills-Liang",
+  "img": true
+ },
+ {
+  "slug": "amazon-sorftime-research-mcp-skill",
+  "title": "亚马逊选品全家桶，一个 skill 调齐四大数据源 —— amazon-sorftime-research-mcp-skill 介绍",
+  "link": "https://github.com/liangdabiao/amazon-sorftime-research-MCP-skill",
+  "img": true
+ },
+ {
+  "slug": "apiz-use",
+  "title": "不懂代码也能让 AI 帮你做电商图、短视频和角色设计 —— apiz-use 介绍",
+  "link": "https://github.com/liangdabiao/apiz-skill/tree/main/skills/apiz-use",
+  "img": true
+ },
+ {
+  "slug": "apiz",
+  "title": "想用几百种 AI 模型画图、做视频、配音，又不想一个个去注册？—— apiz 介绍",
+  "link": "https://github.com/liangdabiao/apiz-skill",
+  "img": true
+ },
+ {
+  "slug": "autogen-financial-analysis",
+  "title": "基于微软 AutoGen 的企业级金融分析系统 —— autogen-financial-analysis 介绍",
+  "link": "https://github.com/liangdabiao/autogen-financial-analysis",
+  "img": true
+ },
+ {
+  "slug": "boardgame-io",
+  "title": "想自己做一款棋牌或桌游？它帮你把规则写成能跑的游戏 —— boardgame-io 介绍",
+  "link": "https://github.com/liangdabiao/boardgame-io-skill",
+  "img": true
+ },
+ {
+  "slug": "brickMosaic",
+  "title": "想把照片变成乐高像素画？交给它出拼搭说明书和零件清单 —— brickMosaic 介绍",
+  "link": "https://github.com/liangdabiao/brickMosaic",
+  "img": true
+ },
+ {
+  "slug": "brightdata-research",
+  "title": "想让 AI 帮你抓全网数据做深度调研？—— brightdata-research 介绍",
+  "link": "https://github.com/liangdabiao/Bright-Data-MCP-Claude-Skill-deep-research",
+  "img": true
+ },
+ {
+  "slug": "business-idea-validator",
+  "title": "有个生意点子？先让 AI 上网验证靠不靠谱 —— business-idea-validator 介绍",
+  "link": "https://github.com/liangdabiao/Business_Idea_Validator",
+  "img": true
+ },
+ {
+  "slug": "claude-agent-sdk",
+  "title": "想做一个会自己干活的 AI 应用？这个技能把底层都铺好了 —— claude-agent-sdk 介绍",
+  "link": "https://github.com/liangdabiao/llm-wiki-claude-agent-sdk-agentic-rag",
+  "img": true
+ },
+ {
+  "slug": "claude-code-deep-research-main",
+  "title": "跟着教程，用 Claude Code 一步步造一个 Deep Research —— claude-code-deep-research-main 介绍",
+  "link": "https://github.com/liangdabiao/Claude-Code-Deep-Research-main",
+  "img": true
+ },
+ {
+  "slug": "claude-code-stock-deep-research-agent",
+  "title": "28 个 AI 研究员并行干活的股票尽调系统 —— claude-code-stock-deep-research-agent 介绍",
+  "link": "https://github.com/liangdabiao/Claude-Code-Stock-Deep-Research-Agent",
+  "img": true
+ },
+ {
+  "slug": "claude-data-analysis-ultra-main",
+  "title": "小白一键做互联网/电商数据分析 —— claude-data-analysis-ultra-main 介绍",
+  "link": "https://github.com/liangdabiao/claude-data-analysis-ultra-main",
+  "img": true
+ },
+ {
+  "slug": "claude-data-analysis",
+  "title": "拿到一堆订单数据不知道从哪下手？—— claude-data-analysis 介绍",
+  "link": "https://github.com/liangdabiao/claude-data-analysis",
+  "img": true
+ },
+ {
+  "slug": "claudesdk-amazon-chat",
+  "title": "亚马逊竞品 Listing 穿透分析工具 —— claudesdk-amazon-chat 介绍",
+  "link": "https://github.com/liangdabiao/claudesdk-amazon-chat",
+  "img": true
+ },
+ {
+  "slug": "claudesdk-amazon-skills-chat",
+  "title": "对话里调 54 个技能的亚马逊 AI 助手 —— claudesdk-amazon-skills-chat 介绍",
+  "link": "https://github.com/liangdabiao/claudesdk-amazon-skills-chat",
+  "img": true
+ },
+ {
+  "slug": "claudesdk-ecom-image-chat",
+  "title": "对话里选模板、出电商图 —— claudesdk-ecom-image-chat 介绍",
+  "link": "https://github.com/liangdabiao/claudesdk-ecom-image-chat",
+  "img": true
+ },
+ {
+  "slug": "claudesdk-exa-chat",
+  "title": "Claude SDK + Exa 的对话式调研平台 —— claudesdk-exa-chat 介绍",
+  "link": "https://github.com/liangdabiao/claudesdk-exa-chat",
+  "img": true
+ },
+ {
+  "slug": "claudesdk-financial-chart-chat",
+  "title": "说句话，自动查 A 股数据画图表 —— claudesdk-financial-chart-chat 介绍",
+  "link": "https://github.com/liangdabiao/claudesdk-financial-chart-chat",
+  "img": true
+ },
+ {
+  "slug": "claudesdk-market-insight-chat",
+  "title": "对话式用户需求洞察与机会分析 —— claudesdk-market-insight-chat 介绍",
+  "link": "https://github.com/liangdabiao/claudesdk-market-insight-chat",
+  "img": true
+ },
+ {
+  "slug": "claudesdk-seedance-chat",
+  "title": "对话式写出 Seedance 视频脚本和分镜 —— claudesdk-seedance-chat 介绍",
+  "link": "https://github.com/liangdabiao/claudesdk-seedance-chat",
+  "img": true
+ },
+ {
+  "slug": "claudesdk-skill",
+  "title": "让 AI 读着文档，自己造一个 TikHub 助手 —— claudesdk-skill 介绍",
+  "link": "https://github.com/liangdabiao/claudesdk-skill",
+  "img": true
+ },
+ {
+  "slug": "course-site-skill",
+  "title": "攒了一堆课程笔记却没地方展示？把它一键变成能看的课程网站 —— course-site-skill 介绍",
+  "link": "https://github.com/liangdabiao/course-site-skill",
+  "img": true
+ },
+ {
+  "slug": "crewai-stock-analysis-system",
+  "title": "带 Web 界面的 CrewAI 智能股票分析系统 —— crewai-stock-analysis-system 介绍",
+  "link": "https://github.com/liangdabiao/crewai_stock_analysis_system",
+  "img": true
+ },
+ {
+  "slug": "deep-research-agent",
+  "title": "丢个主题进去，自动给你吐出一份带引用的完整研究报告 —— deep-research-agent 介绍",
+  "link": "https://github.com/liangdabiao/deep-research-agent-skill",
+  "img": true
+ },
+ {
+  "slug": "deep-search-write",
+  "title": "两个智能体合作写图文并茂的帖子 —— deep-search-write 介绍",
+  "link": "https://github.com/liangdabiao/deep_search_write",
+  "img": true
+ },
+ {
+  "slug": "deepseek-v4-flash-vision-rag",
+  "title": "有一份几百页的 PDF，想随口提问？它让 AI 一页页\"看\"完再回答你—— deepseek-v4-flash-vision-rag 介绍",
+  "link": "https://github.com/liangdabiao/deepseek-v4-flash-vision-rag",
+  "img": true
+ },
+ {
+  "slug": "deepseek-v4-flash-vision-video-rag",
+  "title": "一段视频里的事，想问 AI\"第几秒发生的\"？它让 AI 把视频看完再回答你—— deepseek-v4-flash-vision-video-rag 介绍",
+  "link": "https://github.com/liangdabiao/deepseek-v4-flash-vision-video-rag",
+  "img": true
+ },
+ {
+  "slug": "dingtalk-cli-workflow",
+  "title": "钉钉版 AI 效率系统：10 大工作流 —— dingtalk-cli-workflow 介绍",
+  "link": "https://github.com/liangdabiao/dingtalk-cli-workflow",
+  "img": true
+ },
+ {
+  "slug": "directing-xiaohei-videos",
+  "title": "想让一个黑色小家伙帮你把文章拍成短视频？—— directing-xiaohei-videos 介绍",
+  "link": "https://github.com/liangdabiao/directing-xiaohei-videos",
+  "img": true
+ },
+ {
+  "slug": "do-deepagents-skill",
+  "title": "写复杂业务 AI，先用 DeepAgents 打地基 —— do-deepagents-skill 介绍",
+  "link": "https://github.com/liangdabiao/do-deepagents-skill",
+  "img": true
+ },
+ {
+  "slug": "dsh-plugin-developer-skill",
+  "title": "从零开发 DeepSeek Harness 插件指南 —— dsh-plugin-developer-skill 介绍",
+  "link": "https://github.com/liangdabiao/dsh-plugin-developer-skill",
+  "img": true
+ },
+ {
+  "slug": "easy-amazon-voc",
+  "title": "上传评论 CSV，AI 帮你画出用户画像 —— easy-amazon-voc 介绍",
+  "link": "https://github.com/liangdabiao/easy-amazon-voc",
+  "img": true
+ },
+ {
+  "slug": "easy-investment-agent-crewai",
+  "title": "让 4 个 AI 角色帮你分析 A 股：AKShare + CrewAI 实战 —— easy-investment-agent-crewai 介绍",
+  "link": "https://github.com/liangdabiao/easy_investment_Agent_crewai",
+  "img": true
+ },
+ {
+  "slug": "ecom-details-image-plugin",
+  "title": "在 DeepSeek Harness 里直接出电商图 —— ecom-details-image-plugin 介绍",
+  "link": "https://github.com/liangdabiao/ecom-details-image-plugin",
+  "img": true
+ },
+ {
+  "slug": "ecom-details-image-ui",
+  "title": "一句中文 30 秒出专业电商图（免费额度版） —— ecom-details-image-ui 介绍",
+  "link": "https://github.com/liangdabiao/ecom-details-image-ui",
+  "img": true
+ },
+ {
+  "slug": "ecom-details-image",
+  "title": "电商主图详情页，一套 Prompt 全搞定？—— ecom-details-image 介绍",
+  "link": "https://github.com/liangdabiao/ecom-details-image",
+  "img": true
+ },
+ {
+  "slug": "ecom-video-seedance-prompt",
+  "title": "刷到一条带货爆款视频，想让 AI 照着再来一条？—— ecom-video-seedance-prompt 介绍",
+  "link": "https://github.com/liangdabiao/ecom-video-seedance-prompt",
+  "img": true
+ },
+ {
+  "slug": "edu-analytic-geometry",
+  "title": "一道解析几何题，怎么变成能动手拖的网页 —— edu-analytic-geometry 介绍",
+  "link": "https://github.com/liangdabiao/edulab/tree/master/skills/edu-analytic-geometry",
+  "img": true
+ },
+ {
+  "slug": "edu-chem-reaction",
+  "title": "化学反应到底怎么断键成键，让它变成能转着看的 3D 动画 —— edu-chem-reaction 介绍",
+  "link": "https://github.com/liangdabiao/edulab/tree/master/skills/edu-chem-reaction",
+  "img": true
+ },
+ {
+  "slug": "edu-chem-tutorial",
+  "title": "一节复杂的化学课，怎么变成能一步步播放的互动网页 —— edu-chem-tutorial 介绍",
+  "link": "https://github.com/liangdabiao/edulab/tree/master/skills/edu-chem-tutorial",
+  "img": true
+ },
+ {
+  "slug": "edu-physics-3d",
+  "title": "那些必须转着看的物理现象，怎么变成能旋转的 3D 网页 —— edu-physics-3d 介绍",
+  "link": "https://github.com/liangdabiao/edulab/tree/master/skills/edu-physics-3d",
+  "img": true
+ },
+ {
+  "slug": "edu-physics",
+  "title": "物理题里那些\"动起来\"的过程，怎么变成能拖滑块看的网页 —— edu-physics 介绍",
+  "link": "https://github.com/liangdabiao/edulab/tree/master/skills/edu-physics",
+  "img": true
+ },
+ {
+  "slug": "edu-plane-geometry",
+  "title": "三角形、四边形这些平面几何，怎么变成能拖着玩的网页 —— edu-plane-geometry 介绍",
+  "link": "https://github.com/liangdabiao/edulab/tree/master/skills/edu-plane-geometry",
+  "img": true
+ },
+ {
+  "slug": "edu-sci-viz",
+  "title": "一个科学现象，怎么变成手机电脑都能玩的单页互动实验 —— edu-sci-viz 介绍",
+  "link": "https://github.com/liangdabiao/edulab/tree/master/skills/edu-sci-viz",
+  "img": true
+ },
+ {
+  "slug": "edu-solid-geometry",
+  "title": "立体几何题里那些角和距离，怎么变成能旋转的 3D 模型 —— edu-solid-geometry 介绍",
+  "link": "https://github.com/liangdabiao/edulab/tree/master/skills/edu-solid-geometry",
+  "img": true
+ },
+ {
+  "slug": "exa-company-research",
+  "title": "想摸清一家公司底细？让它去全网帮你挖 —— exa-company-research 介绍",
+  "link": "https://github.com/liangdabiao/exa-research-mcp-skill/tree/main/skills/company-research",
+  "img": true
+ },
+ {
+  "slug": "exa-foreign-trade-research",
+  "title": "想出海卖货？先让它帮你摸透目标国市场 —— exa-foreign-trade-research 介绍",
+  "link": "https://github.com/liangdabiao/exa-research-mcp-skill/tree/main/skills/foreign-trade-research",
+  "img": true
+ },
+ {
+  "slug": "facebook-ads-analyzer",
+  "title": "投了 Facebook 广告却看不懂数据？它帮你一眼分清好坏 —— facebook-ads-analyzer 介绍",
+  "link": "https://github.com/liangdabiao/facebook-ads-analyzer",
+  "img": true
+ },
+ {
+  "slug": "fashion-ai",
+  "title": "平铺图丢进去，AI 自动出模特爆款宣传图 —— fashion-ai 介绍",
+  "link": "https://github.com/liangdabiao/Fashion-AI",
+  "img": true
+ },
+ {
+  "slug": "fastmoss-rpa",
+  "title": "做 TikTok 电商想抄爆款、盯达人？它把榜单数据一键搬下来 —— fastmoss-rpa 介绍",
+  "link": "https://github.com/liangdabiao/fastmoss-rpa-skills",
+  "img": true
+ },
+ {
+  "slug": "fetch-everything",
+  "title": "一个工具箱搞定抓取、提取、部署 —— fetch-everything 介绍",
+  "link": "https://github.com/liangdabiao/fetch-everything",
+  "img": true
+ },
+ {
+  "slug": "flue-framework",
+  "title": "想做一个能联网、能上线的 AI 智能体？这套方法把套路都定好了 —— flue-framework 介绍",
+  "link": "https://github.com/liangdabiao/flue-framework-skill",
+  "img": true
+ },
+ {
+  "slug": "game-gameability",
+  "title": "你的\"游戏创意\"真的该做成游戏吗？这个守门员先帮你挡一道 —— game-gameability 介绍",
+  "link": "",
+  "img": true
+ },
+ {
+  "slug": "geo-content-optimizer",
+  "title": "给一个网址，它告诉你这页内容怎么改才容易被 AI 推荐 —— geo-content-optimizer 介绍",
+  "link": "https://github.com/liangdabiao/GEO-Content-Optimizer-Skill",
+  "img": true
+ },
+ {
+  "slug": "geo-optimizer",
+  "title": "想让 AI 搜索（ChatGPT、豆包等）推荐你的品牌？它帮你按\"AI 口味\"改内容 —— geo-optimizer 介绍",
+  "link": "https://github.com/liangdabiao/GEO-Content-Optimizer-Skill/tree/main/skills/geo-optimizer",
+  "img": true
+ },
+ {
+  "slug": "geogebra-webchat",
+  "title": "聊天框里一句话搞定数学几何画图 —— geogebra-webchat 介绍",
+  "link": "https://github.com/liangdabiao/Geogebra-WebChat",
+  "img": true
+ },
+ {
+  "slug": "geolook",
+  "title": "做 GEO（让 AI 推荐你的品牌）从诊断到交付，它一条龙包了 —— geolook 介绍",
+  "link": "https://github.com/liangdabiao/geolook",
+  "img": true
+ },
+ {
+  "slug": "geometry-math-proof-remotion",
+  "title": "把数学证明做成动画视频，让公式自己\"长\"出来 —— geometry-math-proof-remotion 介绍",
+  "link": "https://github.com/liangdabiao/geometry-math-proof-remotion",
+  "img": true
+ },
+ {
+  "slug": "glm-5.3-flash-vision-rag",
+  "title": "让 AI 读完一本几百页的 PDF，还能告诉你答案在第几页？—— glm-5.3-flash-vision-rag 介绍",
+  "link": "https://github.com/liangdabiao/glm-5.3-flash-vision-rag",
+  "img": true
+ },
+ {
+  "slug": "glm-5.3-flash-vision-video-rag",
+  "title": "想问视频\"这段动作到底怎么发生的\"？让 AI 按秒给你答案—— glm-5.3-flash-vision-video-rag 介绍",
+  "link": "",
+  "img": true
+ },
+ {
+  "slug": "glm-ecom-video-seedance-prompt",
+  "title": "同款带货爆款，换个引擎拆会更准吗？—— glm-ecom-video-seedance-prompt 介绍",
+  "link": "https://github.com/liangdabiao/ecom-video-seedance-prompt",
+  "img": true
+ },
+ {
+  "slug": "godogen",
+  "title": "说一句话，AI 帮你做一个完整 Godot 游戏项目 —— godogen 介绍",
+  "link": "https://github.com/liangdabiao/Godogen",
+  "img": true
+ },
+ {
+  "slug": "hstech-2026-ai-summary",
+  "title": "恒生科技成分股 2026 AI 全景分析 —— hstech-2026-ai-summary 介绍",
+  "link": "https://github.com/liangdabiao/HSTECH_2026_AI_SUMMARY",
+  "img": true
+ },
+ {
+  "slug": "hyperframes-fix",
+  "title": "丢一篇文章，AI 一键出中文短视频 —— hyperframes-fix 介绍",
+  "link": "https://github.com/liangdabiao/hyperframes-fix",
+  "img": true
+ },
+ {
+  "slug": "hyperframes-video-spec-builder",
+  "title": "拍视频前脑袋一团乱？它帮你把想法聊成一份能直接开拍的方案 —— hyperframes-video-spec-builder 介绍",
+  "link": "https://github.com/liangdabiao/hyperframes-fix/tree/main/skill/video-spec-builder",
+  "img": true
+ },
+ {
+  "slug": "i18n-helper-skills",
+  "title": "想把网站或代码做成多语言？这两个助手一个管网页、一个管源码 —— i18n-helper-skills 介绍",
+  "link": "https://github.com/liangdabiao/i18n-helper-skills",
+  "img": true
+ },
+ {
+  "slug": "ian-xiaohei-illustrations",
+  "title": "文章写好了却愁配图？让\"小黑\"把你的观点画成清爽怪诞的手绘图 —— ian-xiaohei-illustrations 介绍",
+  "link": "",
+  "img": true
+ },
+ {
+  "slug": "investment-agent-langgraph-crewai",
+  "title": "CrewAI 多智能体 A 股投资分析 —— investment-agent-langgraph-crewai 介绍",
+  "link": "https://github.com/liangdabiao/investment_Agent_langgraph_crewai",
+  "img": true
+ },
+ {
+  "slug": "keyword-research",
+  "title": "2000+ 关键词不会理？让 AI 帮你分类成能打的词库 —— keyword-research 介绍",
+  "link": "https://github.com/liangdabiao/amazon-sorftime-research-MCP-skill/tree/main/SKILLS/skills/keyword-research",
+  "img": true
+ },
+ {
+  "slug": "langgraph-multi-agent-rag-customer-support",
+  "title": "能查订单、能订机票的多智能体客服系统 —— langgraph-multi-agent-rag-customer-support 介绍",
+  "link": "https://github.com/liangdabiao/langgraph_multi-agent-rag-customer-support",
+  "img": true
+ },
+ {
+  "slug": "langgraph-runtime-skill-agent",
+  "title": "把本地 Skill 一键变成 HTTP API —— langgraph-runtime-skill-agent 介绍",
+  "link": "https://github.com/liangdabiao/langgraph-runtime-skill-agent",
+  "img": true
+ },
+ {
+  "slug": "lark-crm-feishu-cli",
+  "title": "把飞书多维表格变成会聊天的 CRM —— lark-crm-feishu-cli 介绍",
+  "link": "https://github.com/liangdabiao/lark-crm-feishu-cli",
+  "img": true
+ },
+ {
+  "slug": "lark-workflow-feishu-cli",
+  "title": "把飞书变成你的 AI 效率中枢：20 大工作流 —— lark-workflow-feishu-cli 介绍",
+  "link": "https://github.com/liangdabiao/lark-workflow-feishu-cli",
+  "img": true
+ },
+ {
+  "slug": "lego-cinematic-remix",
+  "title": "乐高积木小人主演的 AI 动画 —— lego-cinematic-remix 介绍",
+  "link": "https://github.com/liangdabiao/lego-cinematic-remix",
+  "img": true
+ },
+ {
+  "slug": "liangdabiao-github-io",
+  "title": "一个站点学遍主流 AI Agent 框架 —— liangdabiao-github-io 介绍",
+  "link": "https://github.com/liangdabiao/liangdabiao.github.io",
+  "img": true
+ },
+ {
+  "slug": "liurun-bookwriter",
+  "title": "想写出\"刘润式\"有洞察的商业长文？让这个助手替你搭好骨架 —— liurun-bookwriter 介绍",
+  "link": "https://github.com/liangdabiao/liurun-bookwriter-skills",
+  "img": true
+ },
+ {
+  "slug": "llm-agent-resume",
+  "title": "从 0 到 1 搭建 LLM 简历筛选系统 —— llm-agent-resume 介绍",
+  "link": "https://github.com/liangdabiao/LLM-Agent-Resume",
+  "img": true
+ },
+ {
+  "slug": "llm-wiki-claude-agent-sdk-agentic-rag",
+  "title": "AI 知识编译器 + Claude Agent SDK 组合拳 —— llm-wiki-claude-agent-sdk-agentic-rag 介绍",
+  "link": "https://github.com/liangdabiao/llm-wiki-claude-agent-sdk-agentic-rag",
+  "img": true
+ },
+ {
+  "slug": "llm-wiki",
+  "title": "让 AI 自动帮你维护个人知识库网站 —— llm-wiki 介绍",
+  "link": "https://github.com/liangdabiao/llm-wiki",
+  "img": true
+ },
+ {
+  "slug": "luozhenyu-bookwriter",
+  "title": "想写出\"罗振宇式\"有启发的好文章？这个助手帮你把金句和故事安排明白 —— luozhenyu-bookwriter 介绍",
+  "link": "https://github.com/liangdabiao/liurun-bookwriter-skills/tree/main/SKILLS/skills/luozhenyu-bookwriter",
+  "img": true
+ },
+ {
+  "slug": "make-prompt-seedance2",
+  "title": "想用 AI 生成短视频，但不会写提示词？它帮你写出能用的分镜 —— make-prompt-seedance2 介绍",
+  "link": "https://github.com/liangdabiao/make-prompt-seedance2",
+  "img": true
+ },
+ {
+  "slug": "market-insight",
+  "title": "搞不清用户到底要啥？让它十分钟帮你把人看透 —— market-insight 介绍",
+  "link": "https://github.com/liangdabiao/market-insight-claude-skill",
+  "img": true
+ },
+ {
+  "slug": "math-concept-film",
+  "title": "想讲清楚一个数学概念，能不能让 AI 直接拍部短片？—— math-concept-film 介绍",
+  "link": "https://github.com/liangdabiao/math-concept-film",
+  "img": true
+ },
+ {
+  "slug": "mathigon-skill",
+  "title": "想动手做一套会互动的数学课本，该怎么上手 —— mathigon-skill 介绍",
+  "link": "",
+  "img": true
+ },
+ {
+  "slug": "monica-crm-claude-skill",
+  "title": "聊天即 CRM，边对话边管客户 —— monica-crm-claude-skill 介绍",
+  "link": "https://github.com/liangdabiao/monica-crm-claude-skill",
+  "img": true
+ },
+ {
+  "slug": "multimodal-rag",
+  "title": "不做 OCR，直接让 AI「看」PDF 页面回答 —— multimodal-rag 介绍",
+  "link": "https://github.com/liangdabiao/Multimodal-RAG",
+  "img": true
+ },
+ {
+  "slug": "paper-cutout-remotion",
+  "title": "想做有层次感的剪纸动画，又不会画画？它帮你把故事拆成会动的四层 —— paper-cutout-remotion 介绍",
+  "link": "https://github.com/liangdabiao/paper-cutout-remotion",
+  "img": true
+ },
+ {
+  "slug": "perler-beads-ai",
+  "title": "一键生成拼豆图纸的 AI 网站（326 star） —— perler-beads-ai 介绍",
+  "link": "https://github.com/liangdabiao/perler-beads-ai",
+  "img": true
+ },
+ {
+  "slug": "perler-beads-applet",
+  "title": "手机上随时做拼豆图纸的小程序 —— perler-beads-applet 介绍",
+  "link": "https://github.com/liangdabiao/perlerBeadsApplet",
+  "img": true
+ },
+ {
+  "slug": "pindou-pattern",
+  "title": "把任意图片变成\"照着拼\"的拼豆图纸 —— pindou-pattern 介绍",
+  "link": "",
+  "img": true
+ },
+ {
+  "slug": "podcast-shorts-remotion",
+  "title": "有一段播客音频，想快速变成竖屏短视频？它帮你秒出字幕版 —— podcast-shorts-remotion 介绍",
+  "link": "https://github.com/liangdabiao/podcast-shorts-remotion",
+  "img": true
+ },
+ {
+  "slug": "product-motion-gif",
+  "title": "产品照一键变循环动图 —— product-motion-gif 介绍",
+  "link": "https://github.com/liangdabiao/product-motion-gif",
+  "img": true
+ },
+ {
+  "slug": "product-research",
+  "title": "想选品却看不懂数据？让 AI 当你的选品分析师 —— product-research 介绍",
+  "link": "https://github.com/liangdabiao/amazon-sorftime-research-MCP-skill/tree/main/SKILLS/skills/product-research",
+  "img": true
+ },
+ {
+  "slug": "reddit-business-idea-validator",
+  "title": "想做个生意但怕没人买单？让 Reddit 上的真人帮你投票 —— reddit-business-idea-validator 介绍",
+  "link": "https://github.com/liangdabiao/Reddit_Business_Idea_Validator",
+  "img": true
+ },
+ {
+  "slug": "resume-matcher-agent-cn",
+  "title": "模拟 HR 筛选算法，提前看简历能不能过 —— resume-matcher-agent-cn 介绍",
+  "link": "https://github.com/liangdabiao/resume-matcher-agent-cn",
+  "img": true
+ },
+ {
+  "slug": "resume-matcher",
+  "title": "不知道简历行不行、跟岗位匹不匹配？它像一个严格的 HR 帮你挑刺重写 —— resume-matcher 介绍",
+  "link": "https://github.com/liangdabiao/resume-matcher-skill",
+  "img": true
+ },
+ {
+  "slug": "review-analysis",
+  "title": "买家到底在骂什么？让 AI 从评论里挖出产品痛点 —— review-analysis 介绍",
+  "link": "https://github.com/liangdabiao/amazon-sorftime-research-MCP-skill/tree/main/SKILLS/skills/review-analysis",
+  "img": true
+ },
+ {
+  "slug": "seedance2-storyboard",
+  "title": "想把小说做成多集 AI 短剧？—— seedance2-storyboard 介绍",
+  "link": "https://github.com/liangdabiao/Seedance2-Storyboard-Generator",
+  "img": true
+ },
+ {
+  "slug": "seekmoney-ai",
+  "title": "一个人也能做全平台商机挖掘 —— seekmoney-ai 介绍",
+  "link": "https://github.com/liangdabiao/SeekMoney-ai",
+  "img": true
+ },
+ {
+  "slug": "sellersprite-amazon-research",
+  "title": "想用卖家精灵做全链路调研？让 AI 替你调 43 个数据工具 —— sellersprite-amazon-research 介绍",
+  "link": "https://github.com/liangdabiao/amazon-sorftime-research-MCP-skill/tree/main/SKILLS/skills/sellersprite-amazon-research",
+  "img": true
+ },
+ {
+  "slug": "sellersprite-rpa",
+  "title": "想挖亚马逊选品数据、查竞品，又嫌手动点太累？它一个入口全搞定 —— sellersprite-rpa 介绍",
+  "link": "https://github.com/liangdabiao/sellersprite-rpa-skills",
+  "img": true
+ },
+ {
+  "slug": "sif-amazon-research",
+  "title": "流量掉了查不出原因？让 AI 用 Sif 数据给你做根因诊断 —— sif-amazon-research 介绍",
+  "link": "https://github.com/liangdabiao/sif-amazon-research",
+  "img": true
+ },
+ {
+  "slug": "simple-agentic-stack",
+  "title": "Skill 是程序，MCP 是库，LLM 是语言 —— simple-agentic-stack 介绍",
+  "link": "https://github.com/liangdabiao/Simple-Agentic-Stack",
+  "img": true
+ },
+ {
+  "slug": "simple-ai-toolset",
+  "title": "后端程序员的轻量版 Coze 开发框架 —— simple-ai-toolset 介绍",
+  "link": "https://github.com/liangdabiao/simple_ai_toolset",
+  "img": true
+ },
+ {
+  "slug": "simple-claude-deep-research-agent",
+  "title": "三类代理搭一个极简深度研究系统 —— simple-claude-deep-research-agent 介绍",
+  "link": "https://github.com/liangdabiao/simple_claude_deep_research_agent",
+  "img": true
+ },
+ {
+  "slug": "simple-review-analyzer",
+  "title": "一堆电商差评好评看不过来？让它秒变读懂用户的产品参谋 —— simple-review-analyzer 介绍",
+  "link": "https://github.com/liangdabiao/simple-review-analyzer",
+  "img": true
+ },
+ {
+  "slug": "skill-kefu",
+  "title": "一本书式的完整智能客服方案 —— skill-kefu 介绍",
+  "link": "https://github.com/liangdabiao/SKILL-kefu",
+  "img": true
+ },
+ {
+  "slug": "skill-ten-prompt-generator",
+  "title": "10 个提示词专家随时待命，自动路由 —— skill-ten-prompt-generator 介绍",
+  "link": "https://github.com/liangdabiao/skill-ten-prompt-generator",
+  "img": true
+ },
+ {
+  "slug": "smy-seedance-storyboard",
+  "title": "上美影复古手绘风短剧文档生成器 —— smy-seedance-storyboard 介绍",
+  "link": "https://github.com/liangdabiao/smy-seedance-storyboard",
+  "img": true
+ },
+ {
+  "slug": "social-research-agent",
+  "title": "社媒 + 全网搜索合体的「微舆」调研员 —— social-research-agent 介绍",
+  "link": "https://github.com/liangdabiao/social_research_agent",
+  "img": true
+ },
+ {
+  "slug": "sorftime-rpa",
+  "title": "想用 Sorftime 挖亚马逊数据，又不想一页页手抄？它一个入口抓 11 类 —— sorftime-rpa 介绍",
+  "link": "https://github.com/liangdabiao/sorftime-rpa-skills",
+  "img": true
+ },
+ {
+  "slug": "sprite-gen",
+  "title": "想给游戏做个会动的小角色？说一句话它帮你生成精灵图动画 —— sprite-gen 介绍",
+  "link": "https://github.com/liangdabiao/302Sprite",
+  "img": true
+ },
+ {
+  "slug": "staticshield",
+  "title": "想给网页加个密码锁、只有知道密码的人能看？它把 HTML 加密成自解密页面 —— staticshield 介绍",
+  "link": "https://github.com/liangdabiao/staticshield-skill",
+  "img": true
+ },
+ {
+  "slug": "stem-illustration",
+  "title": "一张科研/教学示意图，怎么让 AI 帮你画出来 —— stem-illustration 介绍",
+  "link": "https://github.com/liangdabiao/stem-illustration-skill",
+  "img": true
+ },
+ {
+  "slug": "stock-deep-research",
+  "title": "说一句\"帮我研究下茅台\"，它像投研团队一样给你出尽调报告 —— stock-deep-research 介绍",
+  "link": "https://github.com/liangdabiao/Claude-Code-Stock-Deep-Research-Agent",
+  "img": true
+ },
+ {
+  "slug": "story-handdrawn-remotion",
+  "title": "有段故事想变成手绘风视频？它让每句话被\"画\"三次 —— story-handdrawn-remotion 介绍",
+  "link": "https://github.com/liangdabiao/story-handdrawn-remotion",
+  "img": true
+ },
+ {
+  "slug": "story-handdrawn-video",
+  "title": "想做会动的手绘蜡笔风短视频？它每段直接生成一段动画 —— story-handdrawn-video 介绍",
+  "link": "https://github.com/liangdabiao/story-handdrawn-video",
+  "img": true
+ },
+ {
+  "slug": "talking-head-remotion",
+  "title": "要做口播视频，又不想从零搭工程？它给你一套现成的模板 —— talking-head-remotion 介绍",
+  "link": "",
+  "img": true
+ },
+ {
+  "slug": "tikhub-api-helper",
+  "title": "想抓抖音、小红书、TikTok 的数据？它帮你查接口、调接口 —— tikhub-api-helper 介绍",
+  "link": "https://github.com/liangdabiao/claudesdk-tikhub-chat/tree/main/.claude/skills/tikhub-api-helper",
+  "img": true
+ },
+ {
+  "slug": "video-clone-lite",
+  "title": "给一条视频，AI 自动复刻成你的版本 —— video-clone-lite 介绍",
+  "link": "https://github.com/liangdabiao/video-clone-lite",
+  "img": true
+ },
+ {
+  "slug": "wechat-article-remotion",
+  "title": "有一篇公众号文章想变成视频？丢个链接就行 —— wechat-article-remotion 介绍",
+  "link": "https://github.com/liangdabiao/wechat-article-remotion",
+  "img": true
+ },
+ {
+  "slug": "wechat-writer",
+  "title": "想认真运营公众号却卡在\"写+配图\"？这个助手从选题一路帮你写到出图 —— wechat-writer 介绍",
+  "link": "",
+  "img": true
+ },
+ {
+  "slug": "wecomcli-crm",
+  "title": "企业微信里的 AI 客户管理工作台 —— wecomcli-crm 介绍",
+  "link": "https://github.com/liangdabiao/wecomcli_crm",
+  "img": true
+ },
+ {
+  "slug": "weekend-city-trip",
+  "title": "下周末去哪个城市玩？它把一周末的活动、演出、美食、地铁全查齐 —— weekend-city-trip 介绍",
+  "link": "https://github.com/liangdabiao/weekend-city-trip",
+  "img": true
+ },
+ {
+  "slug": "whiteboard-explainer",
+  "title": "想让 AI 画出「讲到哪画到哪」的白板讲解视频？—— whiteboard-explainer 介绍",
+  "link": "https://github.com/liangdabiao/whiteboard-explainer",
+  "img": true
+ },
+ {
+  "slug": "wordpress-kefu-ai-agent",
+  "title": "两个文件，给自己的 WordPress 加个 AI 客服 —— wordpress-kefu-ai-agent 介绍",
+  "link": "https://github.com/liangdabiao/wordpress_kefu_ai_agent",
+  "img": true
+ },
+ {
+  "slug": "xhs-business-validator",
+  "title": "有个生意点子？先丢到小红书里看看大家买不买账 —— xhs-business-validator 介绍",
+  "link": "https://github.com/liangdabiao/xhs-business-validator-skill",
+  "img": true
+ },
+ {
+  "slug": "xiyou-insight",
+  "title": "想透视竞品广告和流量？让 AI 用西柚洞察帮你拆 —— xiyou-insight 介绍",
+  "link": "https://github.com/liangdabiao/amazon-sorftime-research-MCP-skill/tree/main/SKILLS/skills/xiyou-insight",
+  "img": true
+ }
+]

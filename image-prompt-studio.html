@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>生图提示词老写不好？它用 JSON 结构化地生成和修改 —— image-prompt-studio 介绍</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<article class="post">
+  <nav class="crumbs"><a href="index.html">&larr; 全部文章</a> &middot; 工具与杂项类</nav>
+  <header class="post-head"><h1>生图提示词老写不好？它用 JSON 结构化地生成和修改 —— image-prompt-studio 介绍</h1></header>
+  <div class="content">
+<p><strong>代码仓库：</strong><a href="https://github.com/liangdabiao/image-prompt-studio" target="_blank" rel="noopener">https://github.com/liangdabiao/image-prompt-studio</a></p>
+<p>结构化 JSON 提示词生成与修改 Skill。一句话生成完整 JSON 绘图提示词，也能对已有提示词做最小化修改、从参考图反推提示词；内置字段规范、下拉词库、9 套预设和 apiz-cli 生图手册。</p>
+<p><img alt="配图：生图提示词老写不好？它用 JSON 结构化地生成和修改" src="assets/image-prompt-studio/01.png" /></p>
+<h2>它到底能做什么</h2>
+<ul>
+<li>一句话 → 完整结构化 JSON 提示词</li>
+<li>已有提示词精准最小化修改，不动其他字段</li>
+<li>兼容 Nano Banana / GPT-Image 双模型家族，走 apiz-cli 生图</li>
+</ul>
+<h2>怎么用</h2>
+<p>在支持 Skill 的 Agent（codex / workbuddy 等）里装好这个技能，直接用大白话下任务：</p>
+<p><strong>场景 1：帮我写一张二次元立绘的 JSON 提示词</strong>
+你：帮我写一张二次元立绘的 JSON 提示词
+AI：它按字段规范生成完整提示词，并给出预设参考</p>
+<p><strong>场景 2：只把背景改成夜景，其他别动</strong>
+你：只把背景改成夜景，其他别动
+AI：它做最小化修改，只改背景相关字段</p>
+<h2>谁适合用</h2>
+<ul>
+<li>用 AI 生图的设计师和创作者</li>
+<li>想要系列作品风格一致的人</li>
+</ul>
+<h2>一点说明 / 小提示</h2>
+<p>它是给 Agent 用的 Skill，不是绘图工具；实际生图依赖 apiz-cli 和对应模型账号。（GitHub 当前 51 star，最近推送 2026-10-15。）</p>
+  </div>
+  <footer class="pager">
+    <span class="prev"><a href="opc-ops-skill.html">&larr; 一个人接私活总被坑？它把报价、定金、验收全管起来</a></span>
+    <span class="next"><a href="redfox_api_skill.html">想让 AI 调用红狐数据？28 类 201 个接口一次查清 &rarr;</a></span>
+  </footer>
+  <p class="back"><a href="index.html">&larr; 返回目录</a></p>
+</article>
+</body>
+</html>
