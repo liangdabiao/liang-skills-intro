@@ -27,6 +27,9 @@ a:hover{text-decoration:underline}
   max-width:1080px;margin:0 auto;padding:56px 24px 28px;text-align:center;
 }
 .hero h1{font-size:32px;margin:0 0 12px;letter-spacing:.5px}
+.hero .contact{margin:0 0 12px;font-size:14px;color:var(--accent);font-weight:600}
+.hero .contact a{color:var(--accent2)}
+.hero .intro{color:var(--muted);font-size:15px;line-height:1.8;margin:0 auto 14px;max-width:760px}
 .hero .sub{color:var(--muted);font-size:17px;margin:0 auto;max-width:640px}
 .hero .meta{margin-top:14px;color:var(--accent);font-weight:600;font-size:14px;letter-spacing:1px}
 .cats{max-width:1080px;margin:0 auto;padding:8px 24px 64px}
