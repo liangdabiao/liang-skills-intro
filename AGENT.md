@@ -52,10 +52,14 @@ git push origin main
 - `assets/wp_*.py`、`assets/_wp_state.json` 等是 WordPress 发布用工作文件，保留本地、不进 git（已忽略）。
 - 每次批量更新后重新跑一次校验，避免 md/html/卡片数量漂移。
 
-## 飞书文档发布（B 方案：文档集合）
+## 飞书知识库发布（左侧目录树形态）
 
-- 位置：飞书云盘文件夹 `AI Skill 开源工具集 · 白话介绍（181 篇）`（token `GGoGfDMG2lza98dTKxbc4M6nnpP`），内含 181 篇独立文档 + 1 篇总目录。
-- 总目录：https://gzn3awouny.feishu.cn/docx/FQindUzdIobd92xeTFpcyGgonHg （`anyone_readable` + `external_access`）。
-- 发布脚本：`F:/all-skill-t0/_audit/feishu_publish/publish.py`（增量，状态在 `state.json`）；总目录脚本：`build_index.py`。
-- 增量发布：改完 md 后重跑 `publish.py`，刷新总目录需删除 `index_state.json` 或直接重跑 `build_index.py`（会覆盖更新）。
-- 发布前需 `lark-cli auth status` 为已登录状态；图片引用已改写为 `https://skills.liangdabiao.com/assets/...`。
+- 知识库空间「AI Skill 开源工具集 · 白话介绍」（space_id `7723648522536357077`，公开范围：企业公开；安全设置允许分享到组织外）。
+- 入口（公开可读）：https://gzn3awouny.feishu.cn/wiki/AWTWwo3G6iK4a4kUijFc5TJanWh
+- 结构：总目录（根节点）→ 8 个分类节点 → 181 篇文章节点，全部在同一个知识库内跳转。
+- 脚本与状态（`F:/all-skill-t0/_audit/feishu_publish/`）：
+  - `publish.py` + `state.json`：把 md 生成飞书 docx（增量）
+  - `to_wiki.py` + `wiki_state.json`：把文档移入 wiki 树（slug → node_token / url）
+  - `update_wiki_index.py`：重写总目录与分类简介（链接指向 `/wiki/<node_token>`）
+- 权限：每篇 docx 设 `anyone_readable` + `external_access=true`；空间本身需在飞书 UI 设为「企业公开」并允许分享到组织外（API 不支持改 visibility）。
+- 新增文章后：改 md → 跑 `publish.py` → 在 `to_wiki.py` 里把新 slug 挂到对应分类节点 → 跑 `update_wiki_index.py`。
