@@ -152,7 +152,12 @@ NEW_SKILLS = {
     "claudesdk-deep-research-chat": "研究与智能体框架类",
     "claudesdk-data-chat": "研究与智能体框架类",
     "deepseek-harness-plugins": "研究与智能体框架类",
+    "anime-action-sakuga": "视频与动画类",
+    "fight-design-engine": "视频与动画类",
+    "overseas-social-research": "市场与选题调研类",
+    "seedance-storyboard-generator-retro-watercolor": "视频与动画类",
 }
+
 # 新增子技能希望紧贴在哪个已有 slug 之后（用于聚合包分组）；
 # 不指定则追加到分类末尾。
 AFTER = {

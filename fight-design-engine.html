@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一句「雨夜巷战一打三」就能开拍？它把打斗构想编译成分镜表 —— fight-design-engine 介绍</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<article class="post">
+  <nav class="crumbs"><a href="index.html">&larr; 全部文章</a> &middot; 视频与动画类</nav>
+  <header class="post-head"><h1>一句「雨夜巷战一打三」就能开拍？它把打斗构想编译成分镜表 —— fight-design-engine 介绍</h1></header>
+  <div class="content">
+<p><strong>代码仓库：</strong><a href="https://github.com/liangdabiao/fight-design-engine" target="_blank" rel="noopener">https://github.com/liangdabiao/fight-design-engine</a></p>
+<p>把一句打斗构想编译成战斗剧情、动作编排、空间调度与八栏动作分镜表。规律和数值全部内建，不查外部资料库也能独立运行，质量靠出口自检保证；不出模型提示词，专管拍什么。</p>
+<p><img alt="配图：一句打斗构想编译成分镜表" src="assets/fight-design-engine/01.png" /></p>
+<h2>它到底能做什么</h2>
+<ul>
+<li>六步链路：创作卡 → 戏剧任务 → 结构骨架 → 逐拍动作链 → 空间调度 → 八栏分镜表</li>
+<li>铁律、能力机制、节奏数值内建，断网也能跑</li>
+<li>出口自检：每一拍都写清谁发起、接触还是落空、位置怎么变</li>
+</ul>
+<h2>怎么用</h2>
+<p>在支持 Skill 的 Agent（codex / workbuddy 等）里装好这个技能，直接用大白话下任务：</p>
+<p><strong>场景 1：武松打虎，15 秒，出分镜表</strong>
+你：武松打虎，15 秒，出分镜表
+AI：输出带空间、动作链、镜头和自检结果的完整分镜表</p>
+<p><strong>场景 2：这段打戏不好看，重来</strong>
+你：这段打戏不好看，重来
+AI：先改戏剧任务（打完改变了什么），再重排动作链与节奏</p>
+<h2>谁适合用</h2>
+<ul>
+<li>短剧/动漫/游戏过场导演</li>
+<li>要快速定动作戏的编剧与分镜师</li>
+</ul>
+<h2>一点说明 / 小提示</h2>
+<p>只做设计不做生成，分镜定稿后自己接生成工具。（GitHub 当前 1 star，最近推送 2026-12-13。）</p>
+  </div>
+  <footer class="pager">
+    <span class="prev"><a href="anime-action-sakuga.html">&larr; 动漫打斗总差一口气？它把 8 大流派写成提示词骨架</a></span>
+    <span class="next"><a href="seedance-storyboard-generator-retro-watercolor.html">市井故事想做成复古水彩 AI 视频？它给出文-资-视-剪全流程 &rarr;</a></span>
+  </footer>
+  <p class="back"><a href="index.html">&larr; 返回目录</a></p>
+</article>
+</body>
+</html>

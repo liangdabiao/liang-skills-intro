@@ -1,10 +1,10 @@
 # 项目集合 · 通俗易懂介绍索引
 
-本目录收录了 `F:\all-skill-t0` 这个 AI 技能项目集合中 **177 个项目** 的入门介绍，每篇都用大白话讲清楚"它能帮人解决什么问题、怎么用、谁适合用、以及它的边界在哪"。
+本目录收录了 `F:\all-skill-t0` 这个 AI 技能项目集合中 **181 个项目** 的入门介绍，每篇都用大白话讲清楚"它能帮人解决什么问题、怎么用、谁适合用、以及它的边界在哪"。
 
 > 说明：这批文章是面向"不懂技术的普通人"写的，刻意避免了术语堆砌。凡是"给做 AI 工具的人用的技能（skill）"，文中都明确标注了它不是双击打开的 App。
 
-> **配图状态**：全部 177 篇文章均已配封面图（共 261 张），图片存放在 `assets/<项目名>/01.png`。原有 138 篇采用「小黑手绘」风格插图（部分含 `02.png`），2026-12 新增文章使用统一版式封面。
+> **配图状态**：全部 181 篇文章均已配封面图（共 265 张），图片存放在 `assets/<项目名>/01.png`。原有 138 篇采用「小黑手绘」风格插图（部分含 `02.png`），2026-12 新增文章使用统一版式封面。
 
 > **完整分类索引**：见 [index.html](index.html)。本文件是该索引的文本镜像，由 `build_site.py` 自动同步生成，请勿手改目录部分。
 
@@ -43,7 +43,7 @@
 - [闲鱼卖家想省点事？它帮你预填上架、巡检消息和记账](xianyu-assistant.md) — xianyu-assistant
 - [想在自己电脑上养一个亚马逊运营助手？它打开浏览器就能干活](amazon-ecom-agent.md) — amazon-ecom-agent
 
-## 二、市场与选题调研类（17 篇）
+## 二、市场与选题调研类（18 篇）
 
 - [想摸清一家公司底细？让它去全网帮你挖](exa-company-research.md) — exa-company-research
 - [想出海卖货？先让它帮你摸透目标国市场](exa-foreign-trade-research.md) — exa-foreign-trade-research
@@ -62,6 +62,7 @@
 - [想靠小红书找副业机会？它帮你从平台生态里挖工具需求](xhs-tool-sidehustle.md) — xhs-tool-sidehustle
 - [有个生意点子想先在抖音验证？它替你读评论、打分出报告](douyin-business-validator.md) — douyin-business-validator
 - [不知道去哪找客户？招聘信息和地图上的门店能告诉你](hiring-signal-leadgen.md) — hiring-signal-leadgen
+- [想验证一个出海想法？它扫完五平台再给 0-100 分](overseas-social-research.md) — overseas-social-research
 
 ## 三、教育科普与数学类（13 篇）
 
@@ -79,7 +80,7 @@
 - [聊天框里一句话搞定数学几何画图](geogebra-webchat.md) — geogebra-webchat
 - [想做能转着看的 3D 实验课件？它给你一套可运行的模板](3d-courseware.md) — 3d-courseware
 
-## 四、视频与动画类（31 篇）
+## 四、视频与动画类（34 篇）
 
 - [把数学证明做成动画视频，让公式自己&quot;长&quot;出来](geometry-math-proof-remotion.md) — geometry-math-proof-remotion
 - [拍视频前脑袋一团乱？它帮你把想法聊成一份能直接开拍的方案](hyperframes-video-spec-builder.md) — hyperframes-video-spec-builder
@@ -112,6 +113,9 @@
 - [想用可灵写一条 45 秒古风打斗？它把导演级提示词拆给你](kling-extreme-performance.md) — kling-extreme-performance
 - [想做一条真人口播感的 UGC 视频？它把选素材到审片全串起来](liang-ugc-video.md) — liang-ugc-video
 - [想用 AI 做一支商业广告片？它从 Brief 一路管到审片](ai-ad-film.md) — ai-ad-film
+- [动漫打斗总差一口气？它把 8 大流派写成提示词骨架](anime-action-sakuga.md) — anime-action-sakuga
+- [一句「雨夜巷战一打三」就能开拍？它把打斗构想编译成分镜表](fight-design-engine.md) — fight-design-engine
+- [市井故事想做成复古水彩 AI 视频？它给出文-资-视-剪全流程](seedance-storyboard-generator-retro-watercolor.md) — seedance-storyboard-generator-retro-watercolor
 
 ## 五、写作与课程类（8 篇）
 
