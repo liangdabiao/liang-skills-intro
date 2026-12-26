@@ -51,3 +51,11 @@ git push origin main
 - 不要删除 `_audit/`、`_work/` 等审计与工作目录；它们是复查依据。
 - `assets/wp_*.py`、`assets/_wp_state.json` 等是 WordPress 发布用工作文件，保留本地、不进 git（已忽略）。
 - 每次批量更新后重新跑一次校验，避免 md/html/卡片数量漂移。
+
+## 飞书文档发布（B 方案：文档集合）
+
+- 位置：飞书云盘文件夹 `AI Skill 开源工具集 · 白话介绍（181 篇）`（token `GGoGfDMG2lza98dTKxbc4M6nnpP`），内含 181 篇独立文档 + 1 篇总目录。
+- 总目录：https://gzn3awouny.feishu.cn/docx/FQindUzdIobd92xeTFpcyGgonHg （`anyone_readable` + `external_access`）。
+- 发布脚本：`F:/all-skill-t0/_audit/feishu_publish/publish.py`（增量，状态在 `state.json`）；总目录脚本：`build_index.py`。
+- 增量发布：改完 md 后重跑 `publish.py`，刷新总目录需删除 `index_state.json` 或直接重跑 `build_index.py`（会覆盖更新）。
+- 发布前需 `lark-cli auth status` 为已登录状态；图片引用已改写为 `https://skills.liangdabiao.com/assets/...`。
