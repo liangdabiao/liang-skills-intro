@@ -247,6 +247,52 @@ def short_title(full: str) -> str:
     return re.sub(r"\s*——.*$", "", full).strip()
 
 
+
+_ATTACH = None
+
+
+def _attach_index():
+    """slug -> (url, size_bytes)。来源 _audit/attach 的附件映射与上传状态；缺失则返回空。"""
+    global _ATTACH
+    if _ATTACH is not None:
+        return _ATTACH
+    import json
+    base = ROOT.parent / "_audit" / "attach"
+    idx = {}
+    try:
+        amap = json.loads((base / "attach_map.json").read_text(encoding="utf-8"))
+        up = json.loads((base / "upload_state.json").read_text(encoding="utf-8"))
+    except Exception:
+        _ATTACH = idx
+        return idx
+    for slug, rec in amap.items():
+        z = up.get(rec.get("zip_name") or "", {})
+        if z.get("uploaded") and z.get("public") and z.get("url"):
+            idx[slug] = (z["url"], int(z.get("size") or 0), rec.get("zip_name") or "")
+    _ATTACH = idx
+    return idx
+
+
+def download_box(slug: str) -> str:
+    """文章顶部的国内直连下载条（无附件时返回空串）。"""
+    hit = _attach_index().get(slug)
+    if not hit:
+        return ""
+    url, size, name = hit
+    if size >= 1 << 20:
+        human = f"{size / (1 << 20):.1f} MB"
+    else:
+        human = f"{size / 1024:.0f} KB"
+    return f'''<div class="dl-box">
+  <span class="dl-icon">📦</span>
+  <div class="dl-main">
+    <p class="dl-title">下载压缩包（{human}）：{name}</p>
+    <p class="dl-note">国内直连 · 无需登录 · 点开后点右上角「下载」即可</p>
+  </div>
+  <a class="dl-btn" href="{url}" target="_blank" rel="noopener">前往下载</a>
+</div>'''
+
+
 def md_to_body(slug: str) -> str:
     """markdown 正文 → html 片段（剔除闲鱼接单文案段）。"""
     raw = (ROOT / f"{slug}.md").read_text(encoding="utf-8")
@@ -287,7 +333,7 @@ def render_post(slug: str, cat: str, full: str, body: str,
 <article class="post">
   <nav class="crumbs"><a href="index.html">&larr; 全部文章</a> &middot; {cat}</nav>
   <header class="post-head"><h1>{full}</h1></header>
-  <div class="content">
+{download_box(slug)}  <div class="content">
 {body}
   </div>
   <footer class="pager">

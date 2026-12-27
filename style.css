@@ -101,3 +101,19 @@ a:hover{text-decoration:underline}
   .hero h1{font-size:26px}
   .post-head h1{font-size:23px}
 }
+
+/* ---------- 国内下载包 ---------- */
+.dl-box{
+  display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  margin:18px 0 6px;padding:14px 18px;border-radius:12px;
+  background:#fff5f2;border:1px solid #f6d5cc;
+}
+.dl-box .dl-icon{font-size:22px;line-height:1}
+.dl-box .dl-main{flex:1;min-width:210px}
+.dl-box .dl-title{font-size:15px;font-weight:700;color:var(--ink);margin:0 0 3px}
+.dl-box .dl-note{font-size:12.5px;color:var(--muted);margin:0}
+.dl-box .dl-btn{
+  display:inline-block;padding:9px 18px;border-radius:999px;
+  background:var(--accent);color:#fff;font-size:14px;font-weight:600;white-space:nowrap;
+}
+.dl-box .dl-btn:hover{background:#d6452f}

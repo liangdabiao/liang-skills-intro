@@ -12,7 +12,7 @@
 | 文件 | 作用 |
 |---|---|
 | `*.md` | 文章源文件，唯一真源；改内容只改 md，再跑构建。 |
-| `build_site.py` | 从 md 生成 html、README.md、index.html；顶部 `NEW_SKILLS` 字典登记新文章 slug→分类。 |
+| `build_site.py` | 从 md 生成 html、README.md、index.html；顶部 `NEW_SKILLS` 字典登记新文章 slug→分类；`download_box()` 读取 `_audit/attach/attach_map.json` + `upload_state.json`，在每篇顶部渲染飞书云盘下载条（无附件则自动省略）。 |
 | `index.html` | 首页，由构建脚本生成；分类卡片数必须等于 md 数。 |
 | `README.md` | 由构建脚本生成，含项目路径与统计；不要手改。 |
 | `assets/<slug>/01.png` | 封面。原有 138 篇是小黑手绘风，2026-12 新增用统一版式封面。 |
