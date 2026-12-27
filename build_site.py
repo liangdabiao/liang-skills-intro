@@ -268,7 +268,8 @@ def _attach_index():
     for slug, rec in amap.items():
         z = up.get(rec.get("zip_name") or "", {})
         if z.get("uploaded") and z.get("public") and z.get("url"):
-            idx[slug] = (z["url"], int(z.get("size") or 0), rec.get("zip_name") or "")
+            idx[slug] = (z["url"], int(z.get("size") or 0), z.get("name") or rec.get("zip_name") or "",
+                         bool(z.get("slim")))
     _ATTACH = idx
     return idx
 
@@ -278,16 +279,22 @@ def download_box(slug: str) -> str:
     hit = _attach_index().get(slug)
     if not hit:
         return ""
-    url, size, name = hit
+    url, size, name, slim = hit
     if size >= 1 << 20:
         human = f"{size / (1 << 20):.1f} MB"
     else:
         human = f"{size / 1024:.0f} KB"
+    if slim:
+        title = f"下载精简版压缩包（{human}）：{name}"
+        note = "精简版已剔除示例图片 / 视频 / 音频等大素材，仅保留 SKILL.md 与代码；完整版请到 GitHub 仓库下载。国内直连 · 无需登录。"
+    else:
+        title = f"下载压缩包（{human}）：{name}"
+        note = "国内直连 · 无需登录 · 点开后点右上角「下载」即可"
     return f'''<div class="dl-box">
   <span class="dl-icon">📦</span>
   <div class="dl-main">
-    <p class="dl-title">下载压缩包（{human}）：{name}</p>
-    <p class="dl-note">国内直连 · 无需登录 · 点开后点右上角「下载」即可</p>
+    <p class="dl-title">{title}</p>
+    <p class="dl-note">{note}</p>
   </div>
   <a class="dl-btn" href="{url}" target="_blank" rel="noopener">前往下载</a>
 </div>'''
