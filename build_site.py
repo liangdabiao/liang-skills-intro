@@ -22,6 +22,9 @@ import markdown
 
 ROOT = Path(__file__).parent.resolve()
 
+# 全站嵌入的知识库问答浮窗（EdgeOne Pages Functions + 智谱知识库，见 github.com/liangdabiao/kb-ask-widget）
+WIDGET = '<script src="https://ask.liangdabiao.com/ask.js" defer data-site="skills" data-title="AI Skill 助手" data-subtitle="回答来自本站 181 篇文档 · 仅供参考" data-greeting="你好！我是本站的 AI 助手，可以帮你查这 181 篇 skill 文档：某个场景用哪个 skill、怎么下载安装、怎么用。直接问我就行。" data-color="#2563eb" data-position="right"></script>'
+
 # 新增 skill 在这里登记：slug -> 分类名。已存在的 slug 会被跳过（不重复插入）。
 NEW_SKILLS = {
     "directing-xiaohei-videos": "视频与动画类",
@@ -349,6 +352,7 @@ def render_post(slug: str, cat: str, full: str, body: str,
   </footer>
   <p class="back"><a href="index.html">&larr; 返回目录</a></p>
 </article>
+<script src="https://ask.liangdabiao.com/ask.js" defer data-site="skills" data-title="AI Skill 助手" data-subtitle="回答来自本站 181 篇文档 · 仅供参考" data-greeting="你好！我是本站的 AI 助手，可以帮你查这 181 篇 skill 文档：某个场景用哪个 skill、怎么下载安装、怎么用。直接问我就行。" data-color="#2563eb" data-position="right"></script>
 </body>
 </html>
 """
@@ -399,6 +403,7 @@ def render_index(cats: list[tuple[str, list[str]]], titles: dict[str, str]) -> s
     parts += [
         "</main>",
         '<footer class="foot">本地静态站点 &middot; 由 Markdown 自动生成</footer>',
+        WIDGET,
         "</body>",
         "</html>",
         "",
@@ -464,6 +469,7 @@ def render_readme_html() -> str:
   </div>
   <p class="back"><a href="index.html">&larr; 返回目录</a></p>
 </article>
+<script src="https://ask.liangdabiao.com/ask.js" defer data-site="skills" data-title="AI Skill 助手" data-subtitle="回答来自本站 181 篇文档 · 仅供参考" data-greeting="你好！我是本站的 AI 助手，可以帮你查这 181 篇 skill 文档：某个场景用哪个 skill、怎么下载安装、怎么用。直接问我就行。" data-color="#2563eb" data-position="right"></script>
 </body>
 </html>
 """
